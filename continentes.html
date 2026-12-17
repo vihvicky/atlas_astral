@@ -1,57 +1,1038 @@
 <!DOCTYPE html>
+
 <html lang="pt-br">
 <head>
-    <meta charset="UTF-8">
-    <title>Base de Dados — Atlas Astral</title>
+<meta charset="utf-8"/>
+<title>Base de Dados — Atlas Astral</title>
 </head>
 <body>
-    <h1>Base de Dados — Atlas Astral</h1>
-    <table id="tabela-dados" border="1">
-        <thead>
-            <tr>
-                <th>Nome</th>
-                <th>Data de Nascimento</th>
-                <th>Ano de Fama</th>
-                <th>Continente</th>
-                <th>Setor</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr><td>Pelé</td><td>23/10/1940</td><td>1958</td><td>América</td><td>Jogadores de Futebol</td></tr>
-            <tr><td>Lionel Messi</td><td>24/06/1987</td><td>2005</td><td>América</td><td>Jogadores de Futebol</td></tr>
-            <tr><td>Cristiano Ronaldo</td><td>05/02/1985</td><td>2003</td><td>Europa</td><td>Jogadores de Futebol</td></tr>
-            <tr><td>Mohamed Salah</td><td>15/06/1992</td><td>2012</td><td>África</td><td>Jogadores de Futebol</td></tr>
-            <tr><td>Sam Kerr</td><td>10/09/1993</td><td>2009</td><td>Oceania</td><td>Jogadores de Futebol</td></tr>
-            <tr><td>Rebeca Andrade</td><td>08/05/1999</td><td>2016</td><td>América</td><td>Ginastas</td></tr>
-            <tr><td>Simone Biles</td><td>14/03/1997</td><td>2013</td><td>América</td><td>Ginastas</td></tr>
-            <tr><td>Kohei Uchimura</td><td>03/01/1989</td><td>2008</td><td>Ásia</td><td>Ginastas</td></tr>
-            <tr><td>Nadia Comăneci</td><td>12/11/1961</td><td>1976</td><td>Europa</td><td>Ginastas</td></tr>
-            <tr><td>Beyoncé</td><td>04/09/1981</td><td>1997</td><td>América</td><td>Cantores</td></tr>
-            <tr><td>Anitta</td><td>30/03/1993</td><td>2013</td><td>América</td><td>Cantores</td></tr>
-            <tr><td>Freddie Mercury</td><td>05/09/1946</td><td>1973</td><td>Europa</td><td>Cantores</td></tr>
-            <tr><td>Jungkook</td><td>01/09/1997</td><td>2013</td><td>Ásia</td><td>Cantores</td></tr>
-            <tr><td>Burna Boy</td><td>02/07/1991</td><td>2012</td><td>África</td><td>Cantores</td></tr>
-            <tr><td>Sia</td><td>18/12/1975</td><td>2000</td><td>Oceania</td><td>Cantores</td></tr>
-            <tr><td>Fernanda Montenegro</td><td>16/10/1929</td><td>1951</td><td>América</td><td>Atores</td></tr>
-            <tr><td>Cillian Murphy</td><td>25/05/1976</td><td>2002</td><td>Europa</td><td>Atores</td></tr>
-            <tr><td>Michelle Yeoh</td><td>06/08/1962</td><td>1985</td><td>Ásia</td><td>Atores</td></tr>
-            <tr><td>Lupita Nyong'o</td><td>01/03/1983</td><td>2013</td><td>África</td><td>Atores</td></tr>
-            <tr><td>Cate Blanchett</td><td>14/05/1969</td><td>1997</td><td>Oceania</td><td>Atores</td></tr>
-            <tr><td>Giba</td><td>23/12/1976</td><td>1995</td><td>América</td><td>Jogadores de Vôlei</td></tr>
-            <tr><td>Paola Egonu</td><td>18/12/1998</td><td>2016</td><td>Europa</td><td>Jogadores de Vôlei</td></tr>
-            <tr><td>Yuki Ishikawa</td><td>11/12/1995</td><td>2014</td><td>Ásia</td><td>Jogadores de Vôlei</td></tr>
-            <tr><td>Marie Curie</td><td>07/11/1867</td><td>1898</td><td>Europa</td><td>Cientistas e Inventores</td></tr>
-            <tr><td>Albert Einstein</td><td>14/03/1879</td><td>1905</td><td>Europa</td><td>Cientistas e Inventores</td></tr>
-            <tr><td>Santos Dumont</td><td>20/07/1873</td><td>1901</td><td>América</td><td>Cientistas e Inventores</td></tr>
-            <tr><td>Tu Youyou</td><td>30/12/1930</td><td>1972</td><td>Ásia</td><td>Cientistas e Inventores</td></tr>
-            <tr><td>Nelson Mandela</td><td>18/07/1918</td><td>1962</td><td>África</td><td>Líderes e Pensadores Sociais</td></tr>
-            <tr><td>Mahatma Gandhi</td><td>02/10/1869</td><td>1915</td><td>Ásia</td><td>Líderes e Pensadores Sociais</td></tr>
-            <tr><td>Martin Luther King Jr.</td><td>15/01/1929</td><td>1955</td><td>América</td><td>Líderes e Pensadores Sociais</td></tr>
-            <tr><td>Khaby Lame</td><td>09/03/2000</td><td>2020</td><td>Europa</td><td>Influencers</td></tr>
-            <tr><td>Casimiro</td><td>20/10/1993</td><td>2020</td><td>América</td><td>Influencers</td></tr>
-            <tr><td>Kayla Itsines</td><td>21/05/1991</td><td>2014</td><td>Oceania</td><td>Influencers</td></tr>
-            <tr><td>Elsa Majimbo</td><td>29/06/2001</td><td>2020</td><td>África</td><td>Influencers</td></tr>
-        </tbody>
-    </table>
+<h1>Base de Dados — Atlas Astral</h1>
+<table border="1" id="tabela-dados">
+<thead>
+<tr>
+<th>Nome</th>
+<th>Data de Nascimento</th>
+<th>Ano de Fama</th>
+<th>Continente</th>
+<th>Setor</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>﻿1. Michael Jackson</td><td>29/08/1958</td><td>1969</td><td>América</td><td>Cantores</td></tr>
+<tr><td>Elvis Presley</td><td>08/01/1935</td><td>1956</td><td>América</td><td>Cantores</td></tr>
+<tr><td>Bob Dylan</td><td>24/05/1941</td><td>1963</td><td>América</td><td>Cantores</td></tr>
+<tr><td>Madonna</td><td>16/08/1958</td><td>1984</td><td>América</td><td>Cantores</td></tr>
+<tr><td>Prince</td><td>07/06/1958</td><td>1979</td><td>América</td><td>Cantores</td></tr>
+<tr><td>Whitney Houston</td><td>09/08/1963</td><td>1985</td><td>América</td><td>Cantores</td></tr>
+<tr><td>Beyoncé</td><td>04/09/1981</td><td>1997</td><td>América</td><td>Cantores</td></tr>
+<tr><td>Stevie Wonder</td><td>13/05/1950</td><td>1963</td><td>América</td><td>Cantores</td></tr>
+<tr><td>Aretha Franklin</td><td>25/03/1942</td><td>1967</td><td>América</td><td>Cantores</td></tr>
+<tr><td>Frank Sinatra</td><td>12/12/1915</td><td>1940</td><td>América</td><td>Cantores</td></tr>
+<tr><td>Ray Charles</td><td>23/09/1930</td><td>1954</td><td>América</td><td>Cantores</td></tr>
+<tr><td>Bruce Springsteen</td><td>23/09/1949</td><td>1975</td><td>América</td><td>Cantores</td></tr>
+<tr><td>Celine Dion</td><td>30/03/1968</td><td>1981</td><td>América</td><td>Cantores</td></tr>
+<tr><td>Shakira</td><td>02/02/1977</td><td>1996</td><td>América</td><td>Cantores</td></tr>
+<tr><td>Gilberto Gil</td><td>26/06/1942</td><td>1967</td><td>América</td><td>Cantores</td></tr>
+<tr><td>Caetano Veloso</td><td>07/08/1942</td><td>1967</td><td>América</td><td>Cantores</td></tr>
+<tr><td>Roberto Carlos</td><td>19/04/1941</td><td>1965</td><td>América</td><td>Cantores</td></tr>
+<tr><td>Chico Buarque</td><td>19/06/1944</td><td>1966</td><td>América</td><td>Cantores</td></tr>
+<tr><td>Elis Regina</td><td>17/03/1945</td><td>1965</td><td>América</td><td>Cantores</td></tr>
+<tr><td>Tom Jobim</td><td>25/01/1927</td><td>1956</td><td>América</td><td>Cantores</td></tr>
+<tr><td>Anitta</td><td>30/03/1993</td><td>2013</td><td>América</td><td>Cantores</td></tr>
+<tr><td>Luis Miguel</td><td>19/04/1970</td><td>1982</td><td>América</td><td>Cantores</td></tr>
+<tr><td>Gloria Estefan</td><td>01/09/1957</td><td>1985</td><td>América</td><td>Cantores</td></tr>
+<tr><td>Ricky Martin</td><td>24/12/1971</td><td>1984</td><td>América</td><td>Cantores</td></tr>
+<tr><td>Mercedes Sosa</td><td>09/07/1935</td><td>1965</td><td>América</td><td>Cantores</td></tr>
+<tr><td>Selena Quintanilla</td><td>16/04/1971</td><td>1987</td><td>América</td><td>Cantores</td></tr>
+<tr><td>Bob Marley</td><td>06/02/1945</td><td>1962</td><td>América</td><td>Cantores</td></tr>
+<tr><td>Rihanna</td><td>20/02/1988</td><td>2005</td><td>América</td><td>Cantores</td></tr>
+<tr><td>Eminem</td><td>17/10/1972</td><td>1999</td><td>América</td><td>Cantores</td></tr>
+<tr><td>Freddie Mercury</td><td>05/09/1946</td><td>1974</td><td>Europa</td><td>Cantores</td></tr>
+<tr><td>John Lennon</td><td>09/10/1940</td><td>1962</td><td>Europa</td><td>Cantores</td></tr>
+<tr><td>Paul McCartney</td><td>18/06/1942</td><td>1963</td><td>Europa</td><td>Cantores</td></tr>
+<tr><td>Mick Jagger</td><td>26/07/1943</td><td>1962</td><td>Europa</td><td>Cantores</td></tr>
+<tr><td>David Bowie</td><td>08/01/1947</td><td>1969</td><td>Europa</td><td>Cantores</td></tr>
+<tr><td>Elton John</td><td>25/03/1947</td><td>1970</td><td>Europa</td><td>Cantores</td></tr>
+<tr><td>Adele</td><td>05/05/1988</td><td>2008</td><td>Europa</td><td>Cantores</td></tr>
+<tr><td>Edith Piaf</td><td>19/12/1915</td><td>1936</td><td>Europa</td><td>Cantores</td></tr>
+<tr><td>Charles Aznavour</td><td>22/05/1924</td><td>1946</td><td>Europa</td><td>Cantores</td></tr>
+<tr><td>Jacques Brel</td><td>08/04/1929</td><td>1953</td><td>Europa</td><td>Cantores</td></tr>
+<tr><td>Björk</td><td>21/11/1965</td><td>1993</td><td>Europa</td><td>Cantores</td></tr>
+<tr><td>Luciano Pavarotti</td><td>12/10/1935</td><td>1961</td><td>Europa</td><td>Cantores</td></tr>
+<tr><td>Andrea Bocelli</td><td>22/09/1958</td><td>1994</td><td>Europa</td><td>Cantores</td></tr>
+<tr><td>Ed Sheeran</td><td>17/02/1991</td><td>2011</td><td>Europa</td><td>Cantores</td></tr>
+<tr><td>Robert Plant</td><td>20/08/1948</td><td>1968</td><td>Europa</td><td>Cantores</td></tr>
+<tr><td>Rod Stewart</td><td>10/01/1945</td><td>1969</td><td>Europa</td><td>Cantores</td></tr>
+<tr><td>Sting</td><td>02/10/1951</td><td>1978</td><td>Europa</td><td>Cantores</td></tr>
+<tr><td>Phil Collins</td><td>30/01/1951</td><td>1981</td><td>Europa</td><td>Cantores</td></tr>
+<tr><td>George Michael</td><td>25/06/1963</td><td>1982</td><td>Europa</td><td>Cantores</td></tr>
+<tr><td>Annie Lennox</td><td>25/12/1954</td><td>1983</td><td>Europa</td><td>Cantores</td></tr>
+<tr><td>Bono</td><td>10/05/1960</td><td>1980</td><td>Europa</td><td>Cantores</td></tr>
+<tr><td>Dua Lipa</td><td>22/08/1995</td><td>2015</td><td>Europa</td><td>Cantores</td></tr>
+<tr><td>Mina</td><td>25/03/1940</td><td>1958</td><td>Europa</td><td>Cantores</td></tr>
+<tr><td>Joan Manuel Serrat</td><td>27/12/1943</td><td>1965</td><td>Europa</td><td>Cantores</td></tr>
+<tr><td>Amy Winehouse</td><td>14/09/1983</td><td>2003</td><td>Europa</td><td>Cantores</td></tr>
+<tr><td>Johnny Hallyday</td><td>15/06/1943</td><td>1960</td><td>Europa</td><td>Cantores</td></tr>
+<tr><td>Ozzy Osbourne</td><td>03/12/1948</td><td>1970</td><td>Europa</td><td>Cantores</td></tr>
+<tr><td>Maria Callas</td><td>02/12/1923</td><td>1947</td><td>Europa</td><td>Cantores</td></tr>
+<tr><td>Enya</td><td>17/05/1961</td><td>1986</td><td>Europa</td><td>Cantores</td></tr>
+<tr><td>Jay Chou</td><td>18/01/1979</td><td>2000</td><td>Ásia</td><td>Cantores</td></tr>
+<tr><td>Teresa Teng</td><td>29/01/1953</td><td>1967</td><td>Ásia</td><td>Cantores</td></tr>
+<tr><td>Faye Wong</td><td>08/08/1969</td><td>1987</td><td>Ásia</td><td>Cantores</td></tr>
+<tr><td>Jacky Cheung</td><td>10/07/1961</td><td>1984</td><td>Ásia</td><td>Cantores</td></tr>
+<tr><td>Andy Lau</td><td>27/09/1961</td><td>1981</td><td>Ásia</td><td>Cantores</td></tr>
+<tr><td>Leslie Cheung</td><td>12/09/1956</td><td>1977</td><td>Ásia</td><td>Cantores</td></tr>
+<tr><td>Jolin Tsai</td><td>15/09/1980</td><td>1999</td><td>Ásia</td><td>Cantores</td></tr>
+<tr><td>JJ Lin</td><td>27/03/1981</td><td>2003</td><td>Ásia</td><td>Cantores</td></tr>
+<tr><td>Lata Mangeshkar</td><td>28/09/1929</td><td>1948</td><td>Ásia</td><td>Cantores</td></tr>
+<tr><td>Kishore Kumar</td><td>04/08/1929</td><td>1948</td><td>Ásia</td><td>Cantores</td></tr>
+<tr><td>Mohammed Rafi</td><td>24/12/1924</td><td>1944</td><td>Ásia</td><td>Cantores</td></tr>
+<tr><td>Asha Bhosle</td><td>08/09/1933</td><td>1948</td><td>Ásia</td><td>Cantores</td></tr>
+<tr><td>A. R. Rahman</td><td>06/01/1967</td><td>1992</td><td>Ásia</td><td>Cantores</td></tr>
+<tr><td>Arijit Singh</td><td>25/04/1987</td><td>2013</td><td>Ásia</td><td>Cantores</td></tr>
+<tr><td>Shreya Ghoshal</td><td>12/03/1984</td><td>2002</td><td>Ásia</td><td>Cantores</td></tr>
+<tr><td>Sonu Nigam</td><td>30/07/1973</td><td>1990</td><td>Ásia</td><td>Cantores</td></tr>
+<tr><td>Nusrat Fateh Ali Khan</td><td>13/10/1948</td><td>1971</td><td>Ásia</td><td>Cantores</td></tr>
+<tr><td>Psy</td><td>31/12/1977</td><td>2012</td><td>Ásia</td><td>Cantores</td></tr>
+<tr><td>IU</td><td>16/05/1993</td><td>2008</td><td>Ásia</td><td>Cantores</td></tr>
+<tr><td>Rain</td><td>25/06/1982</td><td>2002</td><td>Ásia</td><td>Cantores</td></tr>
+<tr><td>BoA</td><td>05/11/1986</td><td>2000</td><td>Ásia</td><td>Cantores</td></tr>
+<tr><td>Kyu Sakamoto</td><td>10/11/1941</td><td>1961</td><td>Ásia</td><td>Cantores</td></tr>
+<tr><td>Hikaru Utada</td><td>19/01/1983</td><td>1998</td><td>Ásia</td><td>Cantores</td></tr>
+<tr><td>Ayumi Hamasaki</td><td>02/10/1978</td><td>1998</td><td>Ásia</td><td>Cantores</td></tr>
+<tr><td>Namie Amuro</td><td>20/09/1977</td><td>1992</td><td>Ásia</td><td>Cantores</td></tr>
+<tr><td>Seiko Matsuda</td><td>10/03/1962</td><td>1980</td><td>Ásia</td><td>Cantores</td></tr>
+<tr><td>Hibari Misora</td><td>29/05/1937</td><td>1949</td><td>Ásia</td><td>Cantores</td></tr>
+<tr><td>Dimash Kudaibergen</td><td>24/05/1994</td><td>2015</td><td>Ásia</td><td>Cantores</td></tr>
+<tr><td>Fairuz</td><td>21/11/1935</td><td>1957</td><td>Ásia</td><td>Cantores</td></tr>
+<tr><td>Miriam Makeba</td><td>04/03/1932</td><td>1960</td><td>África</td><td>Cantores</td></tr>
+<tr><td>Fela Kuti</td><td>15/10/1938</td><td>1969</td><td>África</td><td>Cantores</td></tr>
+<tr><td>Youssou N'Dour</td><td>01/10/1959</td><td>1984</td><td>África</td><td>Cantores</td></tr>
+<tr><td>Salif Keita</td><td>25/08/1949</td><td>1973</td><td>África</td><td>Cantores</td></tr>
+<tr><td>Angélique Kidjo</td><td>14/07/1960</td><td>1991</td><td>África</td><td>Cantores</td></tr>
+<tr><td>Cesária Évora</td><td>27/08/1941</td><td>1988</td><td>África</td><td>Cantores</td></tr>
+<tr><td>Umm Kulthum</td><td>31/12/1898</td><td>1926</td><td>África</td><td>Cantores</td></tr>
+<tr><td>Hugh Masekela</td><td>04/04/1939</td><td>1960</td><td>África</td><td>Cantores</td></tr>
+<tr><td>Joseph Shabalala</td><td>28/08/1941</td><td>1973</td><td>África</td><td>Cantores</td></tr>
+<tr><td>Burna Boy</td><td>02/07/1991</td><td>2012</td><td>África</td><td>Cantores</td></tr>
+<tr><td>Wizkid</td><td>16/07/1990</td><td>2010</td><td>África</td><td>Cantores</td></tr>
+<tr><td>Davido</td><td>21/11/1992</td><td>2011</td><td>África</td><td>Cantores</td></tr>
+<tr><td>King Sunny Adé</td><td>22/09/1946</td><td>1967</td><td>África</td><td>Cantores</td></tr>
+<tr><td>Franco Luambo</td><td>06/07/1938</td><td>1956</td><td>África</td><td>Cantores</td></tr>
+<tr><td>Papa Wemba</td><td>14/06/1949</td><td>1969</td><td>África</td><td>Cantores</td></tr>
+<tr><td>Tabu Ley Rochereau</td><td>13/11/1940</td><td>1959</td><td>África</td><td>Cantores</td></tr>
+<tr><td>Manu Dibango</td><td>12/12/1933</td><td>1972</td><td>África</td><td>Cantores</td></tr>
+<tr><td>Ali Farka Touré</td><td>31/10/1939</td><td>1976</td><td>África</td><td>Cantores</td></tr>
+<tr><td>Oumou Sangaré</td><td>25/02/1968</td><td>1989</td><td>África</td><td>Cantores</td></tr>
+<tr><td>Amr Diab</td><td>11/10/1961</td><td>1983</td><td>África</td><td>Cantores</td></tr>
+<tr><td>Abdel Halim Hafez</td><td>21/06/1929</td><td>1952</td><td>África</td><td>Cantores</td></tr>
+<tr><td>Mohamed Abdel Wahab</td><td>13/03/1902</td><td>1924</td><td>África</td><td>Cantores</td></tr>
+<tr><td>Khaled</td><td>29/02/1960</td><td>1986</td><td>África</td><td>Cantores</td></tr>
+<tr><td>Rachid Taha</td><td>18/09/1958</td><td>1981</td><td>África</td><td>Cantores</td></tr>
+<tr><td>Yemi Alade</td><td>13/03/1989</td><td>2014</td><td>África</td><td>Cantores</td></tr>
+<tr><td>Brenda Fassie</td><td>03/11/1964</td><td>1983</td><td>África</td><td>Cantores</td></tr>
+<tr><td>Lucky Dube</td><td>03/08/1964</td><td>1984</td><td>África</td><td>Cantores</td></tr>
+<tr><td>Rokia Traoré</td><td>24/01/1974</td><td>1998</td><td>África</td><td>Cantores</td></tr>
+<tr><td>Mory Kanté</td><td>29/03/1950</td><td>1987</td><td>África</td><td>Cantores</td></tr>
+<tr><td>Kylie Minogue</td><td>28/05/1968</td><td>1987</td><td>Oceania</td><td>Cantores</td></tr>
+<tr><td>Olivia Newton-John</td><td>26/09/1948</td><td>1971</td><td>Oceania</td><td>Cantores</td></tr>
+<tr><td>Natalie Imbruglia</td><td>04/02/1975</td><td>1997</td><td>Oceania</td><td>Cantores</td></tr>
+<tr><td>Sia</td><td>18/12/1975</td><td>2014</td><td>Oceania</td><td>Cantores</td></tr>
+<tr><td>Keith Urban</td><td>26/10/1967</td><td>1999</td><td>Oceania</td><td>Cantores</td></tr>
+<tr><td>Nick Cave</td><td>22/09/1957</td><td>1983</td><td>Oceania</td><td>Cantores</td></tr>
+<tr><td>Bon Scott</td><td>09/07/1946</td><td>1974</td><td>Oceania</td><td>Cantores</td></tr>
+<tr><td>Angus Young</td><td>31/03/1955</td><td>1973</td><td>Oceania</td><td>Cantores</td></tr>
+<tr><td>Lorde</td><td>07/11/1996</td><td>2013</td><td>Oceania</td><td>Cantores</td></tr>
+<tr><td>Tina Arena</td><td>01/11/1967</td><td>1994</td><td>Oceania</td><td>Cantores</td></tr>
+<tr><td>Delta Goodrem</td><td>09/11/1984</td><td>2003</td><td>Oceania</td><td>Cantores</td></tr>
+<tr><td>Darren Hayes</td><td>08/05/1972</td><td>1997</td><td>Oceania</td><td>Cantores</td></tr>
+<tr><td>Colin Hay</td><td>29/06/1953</td><td>1981</td><td>Oceania</td><td>Cantores</td></tr>
+<tr><td>Gotye</td><td>21/05/1980</td><td>2011</td><td>Oceania</td><td>Cantores</td></tr>
+<tr><td>Kevin Parker</td><td>20/01/1986</td><td>2010</td><td>Oceania</td><td>Cantores</td></tr>
+<tr><td>Iggy Azalea</td><td>07/06/1990</td><td>2014</td><td>Oceania</td><td>Cantores</td></tr>
+<tr><td>Helen Reddy</td><td>25/10/1941</td><td>1971</td><td>Oceania</td><td>Cantores</td></tr>
+<tr><td>Rick Springfield</td><td>23/08/1949</td><td>1981</td><td>Oceania</td><td>Cantores</td></tr>
+<tr><td>Michael Hutchence</td><td>22/01/1960</td><td>1987</td><td>Oceania</td><td>Cantores</td></tr>
+<tr><td>Peter Allen</td><td>10/02/1944</td><td>1970</td><td>Oceania</td><td>Cantores</td></tr>
+<tr><td>Jimmy Barnes</td><td>28/04/1956</td><td>1978</td><td>Oceania</td><td>Cantores</td></tr>
+<tr><td>Guy Sebastian</td><td>26/10/1981</td><td>2003</td><td>Oceania</td><td>Cantores</td></tr>
+<tr><td>Jessica Mauboy</td><td>04/08/1989</td><td>2006</td><td>Oceania</td><td>Cantores</td></tr>
+<tr><td>Troye Sivan</td><td>05/06/1995</td><td>2014</td><td>Oceania</td><td>Cantores</td></tr>
+<tr><td>Flume</td><td>05/11/1991</td><td>2012</td><td>Oceania</td><td>Cantores</td></tr>
+<tr><td>Luke Hemmings</td><td>16/07/1996</td><td>2011</td><td>Oceania</td><td>Cantores</td></tr>
+<tr><td>Neil Finn</td><td>27/05/1958</td><td>1979</td><td>Oceania</td><td>Cantores</td></tr>
+<tr><td>Dave Dobbyn</td><td>03/01/1957</td><td>1982</td><td>Oceania</td><td>Cantores</td></tr>
+<tr><td>Kiri Te Kanawa</td><td>06/03/1944</td><td>1971</td><td>Oceania</td><td>Cantores</td></tr>
+<tr><td>Pelé</td><td>23/10/1940</td><td>1958</td><td>América</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Diego Maradona</td><td>30/10/1960</td><td>1976</td><td>América</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Lionel Messi</td><td>24/06/1987</td><td>2004</td><td>América</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Garrincha</td><td>28/10/1933</td><td>1953</td><td>América</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Zico</td><td>03/03/1953</td><td>1971</td><td>América</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Romário</td><td>29/01/1966</td><td>1985</td><td>América</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Ronaldo Nazário</td><td>18/09/1976</td><td>1994</td><td>América</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Ronaldinho Gaúcho</td><td>21/03/1980</td><td>1998</td><td>América</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Neymar</td><td>05/02/1992</td><td>2009</td><td>América</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Cafu</td><td>07/06/1970</td><td>1990</td><td>América</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Roberto Carlos</td><td>10/04/1973</td><td>1992</td><td>América</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Rivaldo</td><td>19/04/1972</td><td>1992</td><td>América</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Kaká</td><td>22/04/1982</td><td>2001</td><td>América</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Sócrates</td><td>19/02/1954</td><td>1974</td><td>América</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Jairzinho</td><td>25/12/1944</td><td>1964</td><td>América</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Carlos Alberto Torres</td><td>17/07/1944</td><td>1964</td><td>América</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Didi</td><td>08/10/1928</td><td>1949</td><td>América</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Falcão</td><td>16/10/1953</td><td>1973</td><td>América</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Mario Kempes</td><td>15/07/1954</td><td>1973</td><td>América</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Daniel Passarella</td><td>25/05/1953</td><td>1974</td><td>América</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Gabriel Batistuta</td><td>01/02/1969</td><td>1988</td><td>América</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Juan Román Riquelme</td><td>24/06/1978</td><td>1996</td><td>América</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Luis Suárez</td><td>24/01/1987</td><td>2005</td><td>América</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Enzo Francescoli</td><td>12/11/1961</td><td>1982</td><td>América</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Hugo Sánchez</td><td>11/07/1958</td><td>1976</td><td>América</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Carlos Valderrama</td><td>02/09/1961</td><td>1981</td><td>América</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Iván Zamorano</td><td>18/01/1967</td><td>1985</td><td>América</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Landon Donovan</td><td>04/03/1982</td><td>2001</td><td>América</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Alexis Sánchez</td><td>19/12/1988</td><td>2006</td><td>América</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Johan Cruyff</td><td>25/04/1947</td><td>1971</td><td>Europa</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Franz Beckenbauer</td><td>11/09/1945</td><td>1964</td><td>Europa</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Michel Platini</td><td>21/06/1955</td><td>1972</td><td>Europa</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Zinedine Zidane</td><td>23/06/1972</td><td>1989</td><td>Europa</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Cristiano Ronaldo</td><td>05/02/1985</td><td>2002</td><td>Europa</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Ferenc Puskás</td><td>02/04/1927</td><td>1950</td><td>Europa</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Bobby Charlton</td><td>11/10/1938</td><td>1956</td><td>Europa</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Gerd Müller</td><td>03/11/1945</td><td>1964</td><td>Europa</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Marco van Basten</td><td>31/10/1964</td><td>1981</td><td>Europa</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Ruud Gullit</td><td>01/09/1962</td><td>1979</td><td>Europa</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Paolo Maldini</td><td>26/06/1968</td><td>1985</td><td>Europa</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Franco Baresi</td><td>08/05/1960</td><td>1977</td><td>Europa</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Roberto Baggio</td><td>18/02/1967</td><td>1982</td><td>Europa</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Dino Zoff</td><td>28/02/1942</td><td>1961</td><td>Europa</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Lev Yashin</td><td>22/10/1929</td><td>1950</td><td>Europa</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Michael Laudrup</td><td>15/06/1964</td><td>1981</td><td>Europa</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Thierry Henry</td><td>17/08/1977</td><td>1994</td><td>Europa</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Xavi Hernández</td><td>25/01/1980</td><td>1998</td><td>Europa</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Andrés Iniesta</td><td>11/05/1984</td><td>2002</td><td>Europa</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Iker Casillas</td><td>20/05/1981</td><td>1999</td><td>Europa</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Gianluigi Buffon</td><td>28/01/1978</td><td>1995</td><td>Europa</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Andrea Pirlo</td><td>19/05/1979</td><td>1995</td><td>Europa</td><td>Jogadores de Futebol</td></tr>
+<tr><td>David Beckham</td><td>02/05/1975</td><td>1992</td><td>Europa</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Bobby Moore</td><td>12/04/1941</td><td>1958</td><td>Europa</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Eric Cantona</td><td>24/05/1966</td><td>1983</td><td>Europa</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Luka Modrić</td><td>09/09/1985</td><td>2003</td><td>Europa</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Zlatan Ibrahimović</td><td>03/10/1981</td><td>1999</td><td>Europa</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Robert Lewandowski</td><td>21/08/1988</td><td>2005</td><td>Europa</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Kylian Mbappé</td><td>20/12/1998</td><td>2015</td><td>Europa</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Son Heung-min</td><td>08/07/1992</td><td>2015</td><td>Ásia</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Park Ji-sung</td><td>25/02/1981</td><td>2002</td><td>Ásia</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Cha Bum-kun</td><td>22/05/1953</td><td>1978</td><td>Ásia</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Hidetoshi Nakata</td><td>22/01/1977</td><td>1998</td><td>Ásia</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Keisuke Honda</td><td>13/06/1986</td><td>2008</td><td>Ásia</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Shinji Kagawa</td><td>17/03/1989</td><td>2010</td><td>Ásia</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Shunsuke Nakamura</td><td>24/06/1978</td><td>2000</td><td>Ásia</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Ali Daei</td><td>21/03/1969</td><td>1993</td><td>Ásia</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Karim Bagheri</td><td>20/02/1974</td><td>1993</td><td>Ásia</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Sami Al-Jaber</td><td>11/12/1972</td><td>1992</td><td>Ásia</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Majed Abdullah</td><td>01/11/1959</td><td>1978</td><td>Ásia</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Saeed Al-Owairan</td><td>19/08/1967</td><td>1994</td><td>Ásia</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Kazuyoshi Miura</td><td>26/02/1967</td><td>1990</td><td>Ásia</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Hong Myung-bo</td><td>12/02/1969</td><td>1990</td><td>Ásia</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Ahn Jung-hwan</td><td>27/01/1976</td><td>2002</td><td>Ásia</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Lee Young-pyo</td><td>23/04/1977</td><td>2002</td><td>Ásia</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Ki Sung-yueng</td><td>24/01/1989</td><td>2009</td><td>Ásia</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Younis Mahmoud</td><td>03/02/1983</td><td>2007</td><td>Ásia</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Fan Zhiyi</td><td>22/11/1969</td><td>1990</td><td>Ásia</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Sun Jihai</td><td>30/09/1977</td><td>1998</td><td>Ásia</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Zheng Zhi</td><td>20/08/1980</td><td>2000</td><td>Ásia</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Hao Haidong</td><td>09/05/1970</td><td>1990</td><td>Ásia</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Server Djeparov</td><td>03/10/1982</td><td>2008</td><td>Ásia</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Ali Karimi</td><td>08/11/1978</td><td>1998</td><td>Ásia</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Khodadad Azizi</td><td>22/06/1971</td><td>1993</td><td>Ásia</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Ali Mabkhout</td><td>05/10/1990</td><td>2014</td><td>Ásia</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Omar Abdulrahman</td><td>20/09/1991</td><td>2012</td><td>Ásia</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Yasuhito Endo</td><td>28/01/1980</td><td>1998</td><td>Ásia</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Makoto Hasebe</td><td>18/01/1984</td><td>2002</td><td>Ásia</td><td>Jogadores de Futebol</td></tr>
+<tr><td>George Weah</td><td>01/10/1966</td><td>1995</td><td>África</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Eusébio</td><td>25/01/1942</td><td>1960</td><td>África</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Samuel Eto'o</td><td>10/03/1981</td><td>1997</td><td>África</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Didier Drogba</td><td>11/03/1978</td><td>1998</td><td>África</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Yaya Touré</td><td>13/05/1983</td><td>2001</td><td>África</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Mohamed Salah</td><td>15/06/1992</td><td>2010</td><td>África</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Sadio Mané</td><td>10/04/1992</td><td>2011</td><td>África</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Roger Milla</td><td>20/05/1952</td><td>1970</td><td>África</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Abedi Pelé</td><td>05/11/1964</td><td>1982</td><td>África</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Jay-Jay Okocha</td><td>14/08/1973</td><td>1990</td><td>África</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Nwankwo Kanu</td><td>01/08/1976</td><td>1993</td><td>África</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Michael Essien</td><td>03/12/1982</td><td>2000</td><td>África</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Kolo Touré</td><td>19/03/1981</td><td>2000</td><td>África</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Riyad Mahrez</td><td>21/02/1991</td><td>2009</td><td>África</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Rabah Madjer</td><td>15/12/1958</td><td>1978</td><td>África</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Lakhdar Belloumi</td><td>29/12/1958</td><td>1978</td><td>África</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Hossam Hassan</td><td>10/08/1966</td><td>1984</td><td>África</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Mahmoud El Khatib</td><td>30/10/1954</td><td>1973</td><td>África</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Mohamed Aboutrika</td><td>07/11/1978</td><td>1998</td><td>África</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Essam El-Hadary</td><td>15/01/1973</td><td>1996</td><td>África</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Thomas N'Kono</td><td>20/07/1956</td><td>1974</td><td>África</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Rigobert Song</td><td>01/07/1976</td><td>1993</td><td>África</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Salif Keita</td><td>06/12/1946</td><td>1964</td><td>África</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Kalusha Bwalya</td><td>16/08/1963</td><td>1982</td><td>África</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Benni McCarthy</td><td>12/11/1977</td><td>1997</td><td>África</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Mustapha Hadji</td><td>16/11/1971</td><td>1990</td><td>África</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Achraf Hakimi</td><td>04/11/1998</td><td>2016</td><td>África</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Emmanuel Adebayor</td><td>26/02/1984</td><td>2001</td><td>África</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Pierre-Emerick Aubameyang</td><td>18/06/1989</td><td>2007</td><td>África</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Tim Cahill</td><td>06/12/1979</td><td>2004</td><td>Oceania</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Harry Kewell</td><td>22/09/1978</td><td>1995</td><td>Oceania</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Mark Viduka</td><td>09/10/1975</td><td>1993</td><td>Oceania</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Mark Schwarzer</td><td>06/10/1972</td><td>1992</td><td>Oceania</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Mile Jedinak</td><td>03/08/1984</td><td>2006</td><td>Oceania</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Mark Bresciano</td><td>11/02/1980</td><td>1999</td><td>Oceania</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Lucas Neill</td><td>09/03/1978</td><td>1995</td><td>Oceania</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Brett Emerton</td><td>22/02/1979</td><td>1998</td><td>Oceania</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Craig Johnston</td><td>25/06/1960</td><td>1977</td><td>Oceania</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Ned Zelic</td><td>23/07/1971</td><td>1990</td><td>Oceania</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Paul Okon</td><td>05/04/1972</td><td>1991</td><td>Oceania</td><td>Jogadores de Futebol</td></tr>
+<tr><td>John Aloisi</td><td>05/02/1976</td><td>1993</td><td>Oceania</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Tony Vidmar</td><td>04/07/1970</td><td>1989</td><td>Oceania</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Scott Chipperfield</td><td>30/12/1975</td><td>1994</td><td>Oceania</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Mat Ryan</td><td>08/04/1992</td><td>2010</td><td>Oceania</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Aaron Mooy</td><td>15/09/1990</td><td>2012</td><td>Oceania</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Ryan Nelsen</td><td>18/10/1977</td><td>1999</td><td>Oceania</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Wynton Rufer</td><td>29/12/1962</td><td>1981</td><td>Oceania</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Chris Wood</td><td>07/12/1991</td><td>2009</td><td>Oceania</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Winston Reid</td><td>03/07/1988</td><td>2007</td><td>Oceania</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Ivan Vicelich</td><td>03/09/1976</td><td>1994</td><td>Oceania</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Simon Elliott</td><td>10/06/1974</td><td>1994</td><td>Oceania</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Danny Hay</td><td>15/11/1974</td><td>1993</td><td>Oceania</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Steve Sumner</td><td>02/04/1955</td><td>1973</td><td>Oceania</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Ricki Herbert</td><td>10/04/1961</td><td>1980</td><td>Oceania</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Kevin Muscat</td><td>07/08/1973</td><td>1992</td><td>Oceania</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Mathew Leckie</td><td>04/02/1991</td><td>2010</td><td>Oceania</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Jackson Irvine</td><td>07/03/1993</td><td>2011</td><td>Oceania</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Liberato Cacace</td><td>27/09/2000</td><td>2020</td><td>Oceania</td><td>Jogadores de Futebol</td></tr>
+<tr><td>Giba</td><td>23/12/1976</td><td>1995</td><td>América</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Karch Kiraly</td><td>03/11/1960</td><td>1984</td><td>América</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Bruno Rezende</td><td>02/07/1986</td><td>2007</td><td>América</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Sérgio Dutra Santos</td><td>15/10/1975</td><td>2001</td><td>América</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Sheilla Castro</td><td>01/07/1983</td><td>2005</td><td>América</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Jaqueline Carvalho</td><td>31/12/1983</td><td>2005</td><td>América</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Fabiana Claudino</td><td>24/01/1985</td><td>2004</td><td>América</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Fofão</td><td>10/03/1970</td><td>1992</td><td>América</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Mireya Luis</td><td>25/08/1967</td><td>1983</td><td>América</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Regla Torres</td><td>12/02/1975</td><td>1992</td><td>América</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Yumilka Ruiz</td><td>08/05/1978</td><td>1996</td><td>América</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Misty May-Treanor</td><td>30/07/1977</td><td>2000</td><td>América</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Kerri Walsh Jennings</td><td>15/08/1978</td><td>2000</td><td>América</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Emanuel Rego</td><td>15/04/1973</td><td>1996</td><td>América</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Ricardo Santos</td><td>06/01/1975</td><td>2000</td><td>América</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Dante Amaral</td><td>30/09/1980</td><td>2001</td><td>América</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Gustavo Endres</td><td>23/08/1975</td><td>1997</td><td>América</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Wallace de Souza</td><td>26/06/1987</td><td>2011</td><td>América</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Lucarelli</td><td>18/03/1992</td><td>2012</td><td>América</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Gabriela Guimarães</td><td>19/05/1994</td><td>2013</td><td>América</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Fernanda Garay</td><td>10/05/1986</td><td>2011</td><td>América</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Thaísa Daher</td><td>15/05/1987</td><td>2008</td><td>América</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Natália Pereira</td><td>04/04/1989</td><td>2009</td><td>América</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Ana Moser</td><td>14/08/1968</td><td>1988</td><td>América</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Virna Dias</td><td>31/08/1971</td><td>1991</td><td>América</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Maurício Lima</td><td>27/01/1968</td><td>1988</td><td>América</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Giovane Gávio</td><td>07/09/1970</td><td>1990</td><td>América</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Marcelo Negrão</td><td>10/10/1972</td><td>1991</td><td>América</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Tande</td><td>20/03/1970</td><td>1991</td><td>América</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Lorenzo Bernardi</td><td>11/08/1968</td><td>1990</td><td>Europa</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Andrea Giani</td><td>22/04/1970</td><td>1990</td><td>Europa</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Andrea Zorzi</td><td>29/07/1965</td><td>1987</td><td>Europa</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Andrea Lucchetta</td><td>25/11/1962</td><td>1984</td><td>Europa</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Samuele Papi</td><td>20/05/1973</td><td>1994</td><td>Europa</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Ivan Zaytsev</td><td>02/10/1988</td><td>2008</td><td>Europa</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Osmany Juantorena</td><td>12/08/1985</td><td>2003</td><td>Europa</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Simone Giannelli</td><td>09/08/1996</td><td>2015</td><td>Europa</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Paola Egonu</td><td>18/12/1998</td><td>2016</td><td>Europa</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Francesca Piccinini</td><td>10/01/1979</td><td>1995</td><td>Europa</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Earvin N'Gapeth</td><td>12/02/1991</td><td>2010</td><td>Europa</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Jenia Grebennikov</td><td>13/08/1990</td><td>2011</td><td>Europa</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Wilfredo León</td><td>31/07/1993</td><td>2008</td><td>Europa</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Bartosz Kurek</td><td>29/08/1988</td><td>2007</td><td>Europa</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Michał Kubiak</td><td>23/02/1988</td><td>2011</td><td>Europa</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Paweł Zatorski</td><td>21/06/1990</td><td>2009</td><td>Europa</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Sergey Tetyukhin</td><td>23/09/1975</td><td>1996</td><td>Europa</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Maxim Mikhaylov</td><td>19/03/1988</td><td>2008</td><td>Europa</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Dmitriy Muserskiy</td><td>29/10/1988</td><td>2010</td><td>Europa</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Ekaterina Gamova</td><td>17/10/1980</td><td>1999</td><td>Europa</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Lyubov Sokolova</td><td>04/12/1977</td><td>1996</td><td>Europa</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Tijana Bošković</td><td>08/03/1997</td><td>2014</td><td>Europa</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Maja Ognjenović</td><td>06/08/1984</td><td>2005</td><td>Europa</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Ivan Miljković</td><td>13/09/1979</td><td>1998</td><td>Europa</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Nikola Grbić</td><td>06/09/1973</td><td>1995</td><td>Europa</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Vladimir Grbić</td><td>14/12/1970</td><td>1991</td><td>Europa</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Aleksandar Atanasijević</td><td>04/09/1991</td><td>2011</td><td>Europa</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Neslihan Demir</td><td>09/12/1983</td><td>1999</td><td>Europa</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Eda Erdem</td><td>22/06/1987</td><td>2005</td><td>Europa</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Lang Ping</td><td>10/12/1960</td><td>1981</td><td>Ásia</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Zhu Ting</td><td>29/11/1994</td><td>2013</td><td>Ásia</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Hui Ruoqi</td><td>04/03/1991</td><td>2007</td><td>Ásia</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Feng Kun</td><td>28/12/1978</td><td>1997</td><td>Ásia</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Zhao Ruirui</td><td>08/10/1981</td><td>1999</td><td>Ásia</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Yuan Xinyue</td><td>21/12/1996</td><td>2014</td><td>Ásia</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Zhang Changning</td><td>06/11/1995</td><td>2014</td><td>Ásia</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Ding Xia</td><td>13/01/1990</td><td>2014</td><td>Ásia</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Li Yingying</td><td>19/02/2000</td><td>2018</td><td>Ásia</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Sun Yue</td><td>15/03/1973</td><td>1991</td><td>Ásia</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Kim Yeon-koung</td><td>26/02/1988</td><td>2005</td><td>Ásia</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Kim Hee-jin</td><td>29/04/1991</td><td>2011</td><td>Ásia</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Yang Hyo-jin</td><td>14/12/1989</td><td>2008</td><td>Ásia</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Moon Sung-min</td><td>14/09/1986</td><td>2006</td><td>Ásia</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Saori Kimura</td><td>19/08/1986</td><td>2003</td><td>Ásia</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Yoshie Takeshita</td><td>18/03/1978</td><td>1997</td><td>Ásia</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Megumi Kurihara</td><td>31/07/1984</td><td>2001</td><td>Ásia</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Erika Araki</td><td>03/08/1984</td><td>2003</td><td>Ásia</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Yuki Ishikawa</td><td>11/12/1995</td><td>2014</td><td>Ásia</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Yuji Nishida</td><td>30/01/2000</td><td>2018</td><td>Ásia</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Ran Takahashi</td><td>02/09/2001</td><td>2020</td><td>Ásia</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Kunihiro Shimizu</td><td>11/08/1986</td><td>2007</td><td>Ásia</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Masahiro Yanagida</td><td>06/07/1992</td><td>2013</td><td>Ásia</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Sarina Koga</td><td>21/05/1996</td><td>2015</td><td>Ásia</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Mayu Ishikawa</td><td>14/05/2000</td><td>2019</td><td>Ásia</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Saeid Marouf</td><td>20/10/1985</td><td>2005</td><td>Ásia</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Mohammad Mousavi</td><td>22/08/1987</td><td>2007</td><td>Ásia</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Amir Ghafour</td><td>06/06/1991</td><td>2011</td><td>Ásia</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Milad Ebadipour</td><td>17/10/1993</td><td>2014</td><td>Ásia</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Abdalla Bekhit</td><td>10/10/1983</td><td>2005</td><td>África</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Ahmed Salah</td><td>19/08/1984</td><td>2003</td><td>África</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Reda Haikal</td><td>07/11/1990</td><td>2012</td><td>África</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Hossam Abdalla</td><td>16/02/1988</td><td>2009</td><td>África</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Mohamed Masoud</td><td>01/05/1994</td><td>2015</td><td>África</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Ashraf Abouelhassan</td><td>17/05/1975</td><td>1997</td><td>África</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Saleh Fathy</td><td>13/06/1974</td><td>1996</td><td>África</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Hamdy Awad</td><td>14/04/1972</td><td>1992</td><td>África</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Sherif El-Shemerly</td><td>15/06/1965</td><td>1986</td><td>África</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Noureddine Hfaiedh</td><td>27/08/1973</td><td>1994</td><td>África</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Hosni Karamosly</td><td>01/06/1980</td><td>2002</td><td>África</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Marouen Garci</td><td>21/03/1988</td><td>2008</td><td>África</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Hamza Nagga</td><td>29/05/1990</td><td>2011</td><td>África</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Elyes Karamosli</td><td>22/08/1989</td><td>2010</td><td>África</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Ismail Moalla</td><td>30/01/1990</td><td>2011</td><td>África</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Bilel Ben Hassine</td><td>22/06/1983</td><td>2004</td><td>África</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Chaker Ghezal</td><td>14/01/1977</td><td>1998</td><td>África</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Ghazi Guidara</td><td>18/05/1974</td><td>1995</td><td>África</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Mohamed Hachdadi</td><td>02/02/1991</td><td>2013</td><td>África</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Zouheir El Graoui</td><td>01/07/1994</td><td>2015</td><td>África</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Toufik Mahdjoubi</td><td>21/11/1986</td><td>2007</td><td>África</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Lyes Ould Ammar</td><td>19/02/1993</td><td>2014</td><td>África</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Ilyas Achouri</td><td>10/02/1987</td><td>2008</td><td>África</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Amir Kerboua</td><td>16/07/1992</td><td>2013</td><td>África</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Jane Wacu</td><td>24/03/1985</td><td>2006</td><td>África</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Mercy Moim</td><td>01/01/1989</td><td>2007</td><td>África</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Brackcides Khadambi</td><td>14/05/1984</td><td>2005</td><td>África</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Edith Wisah</td><td>20/07/1994</td><td>2014</td><td>África</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Sharon Chepchumba</td><td>26/10/1998</td><td>2017</td><td>África</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Natalie Cook</td><td>19/05/1975</td><td>2000</td><td>Oceania</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Kerri Pottharst</td><td>25/06/1965</td><td>1996</td><td>Oceania</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Julien Prosser</td><td>12/06/1972</td><td>1996</td><td>Oceania</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Lee Zahner</td><td>13/03/1974</td><td>1996</td><td>Oceania</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Mark Williams</td><td>10/04/1973</td><td>1997</td><td>Oceania</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Andrew Schacht</td><td>22/05/1973</td><td>2000</td><td>Oceania</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Joshua Slack</td><td>16/12/1976</td><td>2002</td><td>Oceania</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Chris McHugh</td><td>31/08/1989</td><td>2009</td><td>Oceania</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Damien Schumann</td><td>04/12/1987</td><td>2010</td><td>Oceania</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Cole Durant</td><td>25/02/1991</td><td>2013</td><td>Oceania</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Taliqua Clancy</td><td>25/06/1992</td><td>2012</td><td>Oceania</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Mariafe Artacho del Solar</td><td>24/10/1993</td><td>2014</td><td>Oceania</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Louise Bawden</td><td>07/08/1981</td><td>2000</td><td>Oceania</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Becchara Palmer</td><td>18/06/1988</td><td>2008</td><td>Oceania</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Tamsin Barnett</td><td>10/03/1980</td><td>2000</td><td>Oceania</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Angela Clarke</td><td>02/11/1975</td><td>1996</td><td>Oceania</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Thomas Edgar</td><td>21/06/1989</td><td>2008</td><td>Oceania</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Paul Carroll</td><td>16/05/1986</td><td>2007</td><td>Oceania</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Igor Yudin</td><td>17/06/1987</td><td>2006</td><td>Oceania</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Nathan Roberts</td><td>17/02/1986</td><td>2005</td><td>Oceania</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Aidan Zingel</td><td>19/11/1990</td><td>2009</td><td>Oceania</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Travis Passier</td><td>26/04/1989</td><td>2008</td><td>Oceania</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Adam White</td><td>08/11/1989</td><td>2009</td><td>Oceania</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Luke Perry</td><td>20/11/1995</td><td>2013</td><td>Oceania</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Max Staples</td><td>27/07/1994</td><td>2013</td><td>Oceania</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Lincoln Williams</td><td>06/10/1993</td><td>2012</td><td>Oceania</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Samuel Walker</td><td>19/02/1995</td><td>2014</td><td>Oceania</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Nehemiah Mote</td><td>21/06/1993</td><td>2013</td><td>Oceania</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Trent O'Dea</td><td>11/05/1994</td><td>2013</td><td>Oceania</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Rachel Rourke</td><td>01/10/1988</td><td>2007</td><td>Oceania</td><td>Jogadores de Vôlei</td></tr>
+<tr><td>Simone Biles</td><td>14/03/1997</td><td>2013</td><td>América</td><td>Ginastas</td></tr>
+<tr><td>Rebeca Andrade</td><td>08/05/1999</td><td>2016</td><td>América</td><td>Ginastas</td></tr>
+<tr><td>Daiane dos Santos</td><td>10/02/1983</td><td>2003</td><td>América</td><td>Ginastas</td></tr>
+<tr><td>Arthur Zanetti</td><td>16/04/1990</td><td>2011</td><td>América</td><td>Ginastas</td></tr>
+<tr><td>Diego Hypólito</td><td>19/06/1986</td><td>2005</td><td>América</td><td>Ginastas</td></tr>
+<tr><td>Daniele Hypólito</td><td>08/09/1984</td><td>2001</td><td>América</td><td>Ginastas</td></tr>
+<tr><td>Jade Barbosa</td><td>01/07/1991</td><td>2007</td><td>América</td><td>Ginastas</td></tr>
+<tr><td>Flávia Saraiva</td><td>30/09/1999</td><td>2014</td><td>América</td><td>Ginastas</td></tr>
+<tr><td>Arthur Nory</td><td>18/09/1993</td><td>2015</td><td>América</td><td>Ginastas</td></tr>
+<tr><td>Caio Souza</td><td>12/09/1993</td><td>2015</td><td>América</td><td>Ginastas</td></tr>
+<tr><td>Aly Raisman</td><td>25/05/1994</td><td>2010</td><td>América</td><td>Ginastas</td></tr>
+<tr><td>Gabby Douglas</td><td>31/12/1995</td><td>2011</td><td>América</td><td>Ginastas</td></tr>
+<tr><td>Sunisa Lee</td><td>09/03/2003</td><td>2019</td><td>América</td><td>Ginastas</td></tr>
+<tr><td>Shannon Miller</td><td>10/03/1977</td><td>1991</td><td>América</td><td>Ginastas</td></tr>
+<tr><td>Dominique Dawes</td><td>20/11/1976</td><td>1992</td><td>América</td><td>Ginastas</td></tr>
+<tr><td>Kerri Strug</td><td>19/11/1977</td><td>1992</td><td>América</td><td>Ginastas</td></tr>
+<tr><td>Mary Lou Retton</td><td>24/01/1968</td><td>1984</td><td>América</td><td>Ginastas</td></tr>
+<tr><td>Nastia Liukin</td><td>30/10/1989</td><td>2005</td><td>América</td><td>Ginastas</td></tr>
+<tr><td>Shawn Johnson</td><td>19/01/1992</td><td>2007</td><td>América</td><td>Ginastas</td></tr>
+<tr><td>Carly Patterson</td><td>04/02/1988</td><td>2003</td><td>América</td><td>Ginastas</td></tr>
+<tr><td>Paul Hamm</td><td>24/09/1982</td><td>2000</td><td>América</td><td>Ginastas</td></tr>
+<tr><td>Morgan Hamm</td><td>24/09/1982</td><td>2000</td><td>América</td><td>Ginastas</td></tr>
+<tr><td>Jonathan Horton</td><td>31/12/1985</td><td>2006</td><td>América</td><td>Ginastas</td></tr>
+<tr><td>Danell Leyva</td><td>30/10/1991</td><td>2009</td><td>América</td><td>Ginastas</td></tr>
+<tr><td>Sam Mikulak</td><td>13/10/1992</td><td>2012</td><td>América</td><td>Ginastas</td></tr>
+<tr><td>Bart Conner</td><td>28/03/1958</td><td>1976</td><td>América</td><td>Ginastas</td></tr>
+<tr><td>Kurt Thomas</td><td>29/03/1956</td><td>1976</td><td>América</td><td>Ginastas</td></tr>
+<tr><td>McKayla Maroney</td><td>09/12/1995</td><td>2011</td><td>América</td><td>Ginastas</td></tr>
+<tr><td>Laurie Hernandez</td><td>09/06/2000</td><td>2016</td><td>América</td><td>Ginastas</td></tr>
+<tr><td>Nadia Comăneci</td><td>12/11/1961</td><td>1976</td><td>Europa</td><td>Ginastas</td></tr>
+<tr><td>Larisa Latynina</td><td>27/12/1934</td><td>1954</td><td>Europa</td><td>Ginastas</td></tr>
+<tr><td>Vera Čáslavská</td><td>03/05/1942</td><td>1959</td><td>Europa</td><td>Ginastas</td></tr>
+<tr><td>Olga Korbut</td><td>16/05/1955</td><td>1972</td><td>Europa</td><td>Ginastas</td></tr>
+<tr><td>Svetlana Khorkina</td><td>19/01/1979</td><td>1994</td><td>Europa</td><td>Ginastas</td></tr>
+<tr><td>Aliya Mustafina</td><td>30/09/1994</td><td>2010</td><td>Europa</td><td>Ginastas</td></tr>
+<tr><td>Angelina Melnikova</td><td>18/07/2000</td><td>2016</td><td>Europa</td><td>Ginastas</td></tr>
+<tr><td>Alexei Nemov</td><td>28/05/1976</td><td>1994</td><td>Europa</td><td>Ginastas</td></tr>
+<tr><td>Nikolai Andrianov</td><td>14/10/1952</td><td>1971</td><td>Europa</td><td>Ginastas</td></tr>
+<tr><td>Boris Shakhlin</td><td>27/01/1932</td><td>1954</td><td>Europa</td><td>Ginastas</td></tr>
+<tr><td>Viktor Chukarin</td><td>09/11/1921</td><td>1952</td><td>Europa</td><td>Ginastas</td></tr>
+<tr><td>Alexander Dityatin</td><td>07/08/1957</td><td>1976</td><td>Europa</td><td>Ginastas</td></tr>
+<tr><td>Vitaly Scherbo</td><td>13/01/1972</td><td>1990</td><td>Europa</td><td>Ginastas</td></tr>
+<tr><td>Nikita Nagornyy</td><td>12/02/1997</td><td>2015</td><td>Europa</td><td>Ginastas</td></tr>
+<tr><td>Artur Dalaloyan</td><td>26/04/1996</td><td>2017</td><td>Europa</td><td>Ginastas</td></tr>
+<tr><td>Cătălina Ponor</td><td>20/08/1987</td><td>2003</td><td>Europa</td><td>Ginastas</td></tr>
+<tr><td>Sandra Izbașa</td><td>18/06/1990</td><td>2006</td><td>Europa</td><td>Ginastas</td></tr>
+<tr><td>Simona Amânar</td><td>07/10/1979</td><td>1994</td><td>Europa</td><td>Ginastas</td></tr>
+<tr><td>Daniela Silivaș</td><td>09/05/1972</td><td>1985</td><td>Europa</td><td>Ginastas</td></tr>
+<tr><td>Ecaterina Szabo</td><td>22/01/1968</td><td>1983</td><td>Europa</td><td>Ginastas</td></tr>
+<tr><td>Gina Gogean</td><td>09/09/1977</td><td>1992</td><td>Europa</td><td>Ginastas</td></tr>
+<tr><td>Lavinia Miloșovici</td><td>21/10/1976</td><td>1991</td><td>Europa</td><td>Ginastas</td></tr>
+<tr><td>Max Whitlock</td><td>13/01/1993</td><td>2012</td><td>Europa</td><td>Ginastas</td></tr>
+<tr><td>Beth Tweddle</td><td>01/04/1985</td><td>2002</td><td>Europa</td><td>Ginastas</td></tr>
+<tr><td>Louis Smith</td><td>22/04/1989</td><td>2008</td><td>Europa</td><td>Ginastas</td></tr>
+<tr><td>Epke Zonderland</td><td>16/04/1986</td><td>2009</td><td>Europa</td><td>Ginastas</td></tr>
+<tr><td>Sanne Wevers</td><td>17/09/1991</td><td>2010</td><td>Europa</td><td>Ginastas</td></tr>
+<tr><td>Fabian Hambüchen</td><td>25/10/1987</td><td>2004</td><td>Europa</td><td>Ginastas</td></tr>
+<tr><td>Marcel Nguyen</td><td>08/09/1987</td><td>2007</td><td>Europa</td><td>Ginastas</td></tr>
+<tr><td>Kohei Uchimura</td><td>03/01/1989</td><td>2008</td><td>Ásia</td><td>Ginastas</td></tr>
+<tr><td>Sawao Kato</td><td>11/10/1946</td><td>1968</td><td>Ásia</td><td>Ginastas</td></tr>
+<tr><td>Mitsuo Tsukahara</td><td>22/12/1947</td><td>1968</td><td>Ásia</td><td>Ginastas</td></tr>
+<tr><td>Akinori Nakayama</td><td>01/03/1943</td><td>1966</td><td>Ásia</td><td>Ginastas</td></tr>
+<tr><td>Takashi Ono</td><td>26/07/1931</td><td>1952</td><td>Ásia</td><td>Ginastas</td></tr>
+<tr><td>Yukio Endo</td><td>18/01/1937</td><td>1960</td><td>Ásia</td><td>Ginastas</td></tr>
+<tr><td>Shuji Tsurumi</td><td>29/01/1938</td><td>1960</td><td>Ásia</td><td>Ginastas</td></tr>
+<tr><td>Kenzo Shirai</td><td>24/08/1996</td><td>2013</td><td>Ásia</td><td>Ginastas</td></tr>
+<tr><td>Daiki Hashimoto</td><td>07/08/2001</td><td>2019</td><td>Ásia</td><td>Ginastas</td></tr>
+<tr><td>Kazuma Kaya</td><td>19/11/1996</td><td>2015</td><td>Ásia</td><td>Ginastas</td></tr>
+<tr><td>Mai Murakami</td><td>05/08/1996</td><td>2013</td><td>Ásia</td><td>Ginastas</td></tr>
+<tr><td>Asuka Teramoto</td><td>19/11/1995</td><td>2011</td><td>Ásia</td><td>Ginastas</td></tr>
+<tr><td>Li Ning</td><td>08/09/1963</td><td>1982</td><td>Ásia</td><td>Ginastas</td></tr>
+<tr><td>Zou Kai</td><td>25/02/1988</td><td>2006</td><td>Ásia</td><td>Ginastas</td></tr>
+<tr><td>Yang Wei</td><td>08/02/1980</td><td>1999</td><td>Ásia</td><td>Ginastas</td></tr>
+<tr><td>Li Xiaopeng</td><td>27/07/1981</td><td>1997</td><td>Ásia</td><td>Ginastas</td></tr>
+<tr><td>Chen Yibing</td><td>19/12/1984</td><td>2006</td><td>Ásia</td><td>Ginastas</td></tr>
+<tr><td>Xiao Qin</td><td>12/01/1985</td><td>2001</td><td>Ásia</td><td>Ginastas</td></tr>
+<tr><td>Teng Haibin</td><td>02/01/1985</td><td>2003</td><td>Ásia</td><td>Ginastas</td></tr>
+<tr><td>Zou Jingyuan</td><td>03/01/1998</td><td>2017</td><td>Ásia</td><td>Ginastas</td></tr>
+<tr><td>Xiao Ruoteng</td><td>30/01/1996</td><td>2015</td><td>Ásia</td><td>Ginastas</td></tr>
+<tr><td>Liu Yang</td><td>10/09/1994</td><td>2013</td><td>Ásia</td><td>Ginastas</td></tr>
+<tr><td>Liu Xuan</td><td>12/08/1979</td><td>1996</td><td>Ásia</td><td>Ginastas</td></tr>
+<tr><td>Cheng Fei</td><td>29/05/1988</td><td>2005</td><td>Ásia</td><td>Ginastas</td></tr>
+<tr><td>He Kexin</td><td>01/01/1992</td><td>2008</td><td>Ásia</td><td>Ginastas</td></tr>
+<tr><td>Deng Linlin</td><td>21/04/1992</td><td>2008</td><td>Ásia</td><td>Ginastas</td></tr>
+<tr><td>Guan Chenchen</td><td>25/09/2004</td><td>2020</td><td>Ásia</td><td>Ginastas</td></tr>
+<tr><td>Yang Hak-seon</td><td>06/12/1992</td><td>2010</td><td>Ásia</td><td>Ginastas</td></tr>
+<tr><td>Yeo Seo-jeong</td><td>20/02/2002</td><td>2018</td><td>Ásia</td><td>Ginastas</td></tr>
+<tr><td>Kaylia Nemour</td><td>30/12/2006</td><td>2023</td><td>África</td><td>Ginastas</td></tr>
+<tr><td>Mohamed Bourguieg</td><td>27/01/1993</td><td>2013</td><td>África</td><td>Ginastas</td></tr>
+<tr><td>Hillal Metidji</td><td>14/04/1997</td><td>2016</td><td>África</td><td>Ginastas</td></tr>
+<tr><td>Farah Ann Abdul Hadi</td><td>03/05/1994</td><td>2014</td><td>África</td><td>Ginastas</td></tr>
+<tr><td>Ali Zahran</td><td>22/04/1989</td><td>2010</td><td>África</td><td>Ginastas</td></tr>
+<tr><td>Omar Mohamed</td><td>10/02/1999</td><td>2018</td><td>África</td><td>Ginastas</td></tr>
+<tr><td>Nancy Taman</td><td>15/11/1994</td><td>2013</td><td>África</td><td>Ginastas</td></tr>
+<tr><td>Mandy Mohamed</td><td>23/02/2000</td><td>2018</td><td>África</td><td>Ginastas</td></tr>
+<tr><td>Zeina Ibrahim</td><td>20/06/2003</td><td>2019</td><td>África</td><td>Ginastas</td></tr>
+<tr><td>Jana Mahmoud</td><td>17/08/2004</td><td>2021</td><td>África</td><td>Ginastas</td></tr>
+<tr><td>Sherine El-Zeiny</td><td>23/02/1991</td><td>2008</td><td>África</td><td>Ginastas</td></tr>
+<tr><td>Caitlin Rooskrantz</td><td>05/11/2001</td><td>2018</td><td>África</td><td>Ginastas</td></tr>
+<tr><td>Naveen Daries</td><td>29/10/2001</td><td>2018</td><td>África</td><td>Ginastas</td></tr>
+<tr><td>Kirsten Beckett</td><td>05/03/1996</td><td>2013</td><td>África</td><td>Ginastas</td></tr>
+<tr><td>Claudia Cummins</td><td>12/06/1995</td><td>2012</td><td>África</td><td>Ginastas</td></tr>
+<tr><td>Bianca Mann</td><td>21/04/1997</td><td>2014</td><td>África</td><td>Ginastas</td></tr>
+<tr><td>Zandre Labuschagne</td><td>10/07/1992</td><td>2010</td><td>África</td><td>Ginastas</td></tr>
+<tr><td>Siphamandla Ngcobo</td><td>14/09/1994</td><td>2013</td><td>África</td><td>Ginastas</td></tr>
+<tr><td>Tiaan Grobler</td><td>08/02/1995</td><td>2014</td><td>África</td><td>Ginastas</td></tr>
+<tr><td>Luke Roberts</td><td>18/05/1998</td><td>2016</td><td>África</td><td>Ginastas</td></tr>
+<tr><td>Chaimaa Zemzami</td><td>11/03/1999</td><td>2017</td><td>África</td><td>Ginastas</td></tr>
+<tr><td>Hamza Hossaini</td><td>04/08/1997</td><td>2016</td><td>África</td><td>Ginastas</td></tr>
+<tr><td>Abderrazak Nasser</td><td>19/09/1995</td><td>2014</td><td>África</td><td>Ginastas</td></tr>
+<tr><td>Noureddine Metidji</td><td>02/06/1992</td><td>2011</td><td>África</td><td>Ginastas</td></tr>
+<tr><td>Ahmed El-Maraghy</td><td>15/01/1996</td><td>2015</td><td>África</td><td>Ginastas</td></tr>
+<tr><td>Habiba Marzouk</td><td>14/05/2002</td><td>2019</td><td>África</td><td>Ginastas</td></tr>
+<tr><td>Aliaa Saleh</td><td>04/08/2004</td><td>2021</td><td>África</td><td>Ginastas</td></tr>
+<tr><td>Mariam Selim</td><td>22/11/2001</td><td>2018</td><td>África</td><td>Ginastas</td></tr>
+<tr><td>Salma Said</td><td>01/04/1991</td><td>2008</td><td>África</td><td>Ginastas</td></tr>
+<tr><td>Lauren Mitchell</td><td>23/07/1991</td><td>2009</td><td>Oceania</td><td>Ginastas</td></tr>
+<tr><td>Philippe Rizzo</td><td>09/02/1981</td><td>2000</td><td>Oceania</td><td>Ginastas</td></tr>
+<tr><td>Monette Russo</td><td>04/08/1988</td><td>2005</td><td>Oceania</td><td>Ginastas</td></tr>
+<tr><td>Allana Slater</td><td>03/04/1984</td><td>2000</td><td>Oceania</td><td>Ginastas</td></tr>
+<tr><td>Lisa Skinner</td><td>17/02/1981</td><td>1996</td><td>Oceania</td><td>Ginastas</td></tr>
+<tr><td>Brennon Dowrick</td><td>27/06/1971</td><td>1990</td><td>Oceania</td><td>Ginastas</td></tr>
+<tr><td>Joshua Jefferis</td><td>29/08/1985</td><td>2004</td><td>Oceania</td><td>Ginastas</td></tr>
+<tr><td>Prashanth Sellathurai</td><td>01/10/1986</td><td>2006</td><td>Oceania</td><td>Ginastas</td></tr>
+<tr><td>Samuel Offord</td><td>17/09/1986</td><td>2006</td><td>Oceania</td><td>Ginastas</td></tr>
+<tr><td>Thomas Pichler</td><td>22/03/1988</td><td>2007</td><td>Oceania</td><td>Ginastas</td></tr>
+<tr><td>Mitchell Morgans</td><td>19/05/1991</td><td>2010</td><td>Oceania</td><td>Ginastas</td></tr>
+<tr><td>Michael Mercieca</td><td>26/02/1994</td><td>2013</td><td>Oceania</td><td>Ginastas</td></tr>
+<tr><td>Tyson Bull</td><td>21/05/1993</td><td>2014</td><td>Oceania</td><td>Ginastas</td></tr>
+<tr><td>Heath Thorpe</td><td>16/09/2000</td><td>2019</td><td>Oceania</td><td>Ginastas</td></tr>
+<tr><td>Clay Mason Stephens</td><td>05/03/1997</td><td>2016</td><td>Oceania</td><td>Ginastas</td></tr>
+<tr><td>Jesse Moore</td><td>13/02/2003</td><td>2021</td><td>Oceania</td><td>Ginastas</td></tr>
+<tr><td>Georgia Godwin</td><td>28/10/1997</td><td>2015</td><td>Oceania</td><td>Ginastas</td></tr>
+<tr><td>Emily Little</td><td>29/03/1994</td><td>2010</td><td>Oceania</td><td>Ginastas</td></tr>
+<tr><td>Larrissa Miller</td><td>12/07/1992</td><td>2009</td><td>Oceania</td><td>Ginastas</td></tr>
+<tr><td>Ashleigh Brennan</td><td>18/01/1991</td><td>2008</td><td>Oceania</td><td>Ginastas</td></tr>
+<tr><td>Georgia-Rose Brown</td><td>22/01/1995</td><td>2011</td><td>Oceania</td><td>Ginastas</td></tr>
+<tr><td>Emma Nedov</td><td>11/03/1996</td><td>2012</td><td>Oceania</td><td>Ginastas</td></tr>
+<tr><td>Rianna Mizzen</td><td>16/05/1998</td><td>2015</td><td>Oceania</td><td>Ginastas</td></tr>
+<tr><td>Alexandra Eade</td><td>14/04/1998</td><td>2015</td><td>Oceania</td><td>Ginastas</td></tr>
+<tr><td>Kiara Munteanu</td><td>29/10/1997</td><td>2014</td><td>Oceania</td><td>Ginastas</td></tr>
+<tr><td>Shona Morgan</td><td>19/06/1990</td><td>2006</td><td>Oceania</td><td>Ginastas</td></tr>
+<tr><td>Olivia Vivian</td><td>13/07/1989</td><td>2007</td><td>Oceania</td><td>Ginastas</td></tr>
+<tr><td>Daria Joura</td><td>02/05/1990</td><td>2006</td><td>Oceania</td><td>Ginastas</td></tr>
+<tr><td>Hollie Dykes</td><td>11/09/1990</td><td>2006</td><td>Oceania</td><td>Ginastas</td></tr>
+<tr><td>Kylie Jenner</td><td>10/08/1997</td><td>2015</td><td>América</td><td>Influencers</td></tr>
+<tr><td>Kim Kardashian</td><td>21/10/1980</td><td>2007</td><td>América</td><td>Influencers</td></tr>
+<tr><td>MrBeast</td><td>07/05/1998</td><td>2017</td><td>América</td><td>Influencers</td></tr>
+<tr><td>Charli D'Amelio</td><td>01/05/2004</td><td>2019</td><td>América</td><td>Influencers</td></tr>
+<tr><td>Dixie D'Amelio</td><td>12/08/2001</td><td>2019</td><td>América</td><td>Influencers</td></tr>
+<tr><td>Addison Rae</td><td>06/10/2000</td><td>2019</td><td>América</td><td>Influencers</td></tr>
+<tr><td>Logan Paul</td><td>01/04/1995</td><td>2014</td><td>América</td><td>Influencers</td></tr>
+<tr><td>Jake Paul</td><td>17/01/1997</td><td>2014</td><td>América</td><td>Influencers</td></tr>
+<tr><td>Emma Chamberlain</td><td>22/05/2001</td><td>2017</td><td>América</td><td>Influencers</td></tr>
+<tr><td>James Charles</td><td>23/05/1999</td><td>2016</td><td>América</td><td>Influencers</td></tr>
+<tr><td>Jeffree Star</td><td>15/11/1985</td><td>2006</td><td>América</td><td>Influencers</td></tr>
+<tr><td>Markiplier</td><td>28/06/1989</td><td>2012</td><td>América</td><td>Influencers</td></tr>
+<tr><td>Ninja</td><td>05/06/1991</td><td>2017</td><td>América</td><td>Influencers</td></tr>
+<tr><td>Pokimane</td><td>14/05/1996</td><td>2017</td><td>América</td><td>Influencers</td></tr>
+<tr><td>Valkyrae</td><td>08/01/1992</td><td>2018</td><td>América</td><td>Influencers</td></tr>
+<tr><td>Bretman Rock</td><td>31/07/1998</td><td>2016</td><td>América</td><td>Influencers</td></tr>
+<tr><td>Bella Poarch</td><td>09/02/1997</td><td>2020</td><td>América</td><td>Influencers</td></tr>
+<tr><td>Zach King</td><td>04/02/1990</td><td>2013</td><td>América</td><td>Influencers</td></tr>
+<tr><td>Marques Brownlee</td><td>03/12/1993</td><td>2009</td><td>América</td><td>Influencers</td></tr>
+<tr><td>Casey Neistat</td><td>25/03/1981</td><td>2010</td><td>América</td><td>Influencers</td></tr>
+<tr><td>Whindersson Nunes</td><td>05/01/1995</td><td>2013</td><td>América</td><td>Influencers</td></tr>
+<tr><td>Felipe Neto</td><td>21/01/1988</td><td>2010</td><td>América</td><td>Influencers</td></tr>
+<tr><td>Virginia Fonseca</td><td>06/04/1999</td><td>2018</td><td>América</td><td>Influencers</td></tr>
+<tr><td>Carlinhos Maia</td><td>12/06/1991</td><td>2017</td><td>América</td><td>Influencers</td></tr>
+<tr><td>Casimiro Miguel</td><td>20/10/1993</td><td>2020</td><td>América</td><td>Influencers</td></tr>
+<tr><td>Camila Coelho</td><td>27/02/1988</td><td>2010</td><td>América</td><td>Influencers</td></tr>
+<tr><td>Bianca Andrade</td><td>15/10/1994</td><td>2011</td><td>América</td><td>Influencers</td></tr>
+<tr><td>Gkay</td><td>03/12/1992</td><td>2017</td><td>América</td><td>Influencers</td></tr>
+<tr><td>El Rubius</td><td>13/02/1990</td><td>2011</td><td>América</td><td>Influencers</td></tr>
+<tr><td>Chiara Ferragni</td><td>07/05/1987</td><td>2009</td><td>Europa</td><td>Influencers</td></tr>
+<tr><td>PewDiePie</td><td>24/10/1989</td><td>2010</td><td>Europa</td><td>Influencers</td></tr>
+<tr><td>KSI</td><td>19/06/1993</td><td>2011</td><td>Europa</td><td>Influencers</td></tr>
+<tr><td>Zoella</td><td>28/03/1990</td><td>2009</td><td>Europa</td><td>Influencers</td></tr>
+<tr><td>Dan Howell</td><td>11/06/1991</td><td>2009</td><td>Europa</td><td>Influencers</td></tr>
+<tr><td>Phil Lester</td><td>30/01/1987</td><td>2006</td><td>Europa</td><td>Influencers</td></tr>
+<tr><td>TommyInnit</td><td>09/04/2004</td><td>2020</td><td>Europa</td><td>Influencers</td></tr>
+<tr><td>GeorgeNotFound</td><td>01/11/1996</td><td>2019</td><td>Europa</td><td>Influencers</td></tr>
+<tr><td>Sidemen</td><td>09/09/1992</td><td>2013</td><td>Europa</td><td>Influencers</td></tr>
+<tr><td>Jacksepticeye</td><td>07/02/1990</td><td>2012</td><td>Europa</td><td>Influencers</td></tr>
+<tr><td>NikkieTutorials</td><td>02/03/1994</td><td>2008</td><td>Europa</td><td>Influencers</td></tr>
+<tr><td>Pamela Reif</td><td>09/07/1996</td><td>2012</td><td>Europa</td><td>Influencers</td></tr>
+<tr><td>Bianca Heinicke</td><td>06/02/1993</td><td>2012</td><td>Europa</td><td>Influencers</td></tr>
+<tr><td>Julien Bam</td><td>23/11/1988</td><td>2012</td><td>Europa</td><td>Influencers</td></tr>
+<tr><td>Rezo</td><td>14/08/1992</td><td>2015</td><td>Europa</td><td>Influencers</td></tr>
+<tr><td>Cyprien Iov</td><td>12/05/1989</td><td>2007</td><td>Europa</td><td>Influencers</td></tr>
+<tr><td>Norman Thavaud</td><td>14/04/1987</td><td>2008</td><td>Europa</td><td>Influencers</td></tr>
+<tr><td>Squeezie</td><td>27/01/1996</td><td>2011</td><td>Europa</td><td>Influencers</td></tr>
+<tr><td>Léna Situations</td><td>19/11/1997</td><td>2017</td><td>Europa</td><td>Influencers</td></tr>
+<tr><td>Caroline Receveur</td><td>10/11/1987</td><td>2008</td><td>Europa</td><td>Influencers</td></tr>
+<tr><td>Ibai Llanos</td><td>26/03/1995</td><td>2016</td><td>Europa</td><td>Influencers</td></tr>
+<tr><td>AuronPlay</td><td>05/11/1988</td><td>2012</td><td>Europa</td><td>Influencers</td></tr>
+<tr><td>TheGrefg</td><td>24/04/1997</td><td>2012</td><td>Europa</td><td>Influencers</td></tr>
+<tr><td>Vegetta777</td><td>12/04/1989</td><td>2012</td><td>Europa</td><td>Influencers</td></tr>
+<tr><td>Dulceida</td><td>23/10/1989</td><td>2009</td><td>Europa</td><td>Influencers</td></tr>
+<tr><td>María Pombo</td><td>17/10/1994</td><td>2014</td><td>Europa</td><td>Influencers</td></tr>
+<tr><td>Gianluca Vacchi</td><td>05/08/1967</td><td>2016</td><td>Europa</td><td>Influencers</td></tr>
+<tr><td>Mariano Di Vaio</td><td>09/05/1989</td><td>2012</td><td>Europa</td><td>Influencers</td></tr>
+<tr><td>Favij</td><td>07/04/1995</td><td>2012</td><td>Europa</td><td>Influencers</td></tr>
+<tr><td>Park Hye-min</td><td>22/01/1990</td><td>2015</td><td>Ásia</td><td>Influencers</td></tr>
+<tr><td>Li Ziqi</td><td>06/07/1990</td><td>2016</td><td>Ásia</td><td>Influencers</td></tr>
+<tr><td>Papi Jiang</td><td>17/02/1987</td><td>2015</td><td>Ásia</td><td>Influencers</td></tr>
+<tr><td>Austin Li</td><td>07/06/1992</td><td>2018</td><td>Ásia</td><td>Influencers</td></tr>
+<tr><td>Viya</td><td>07/09/1985</td><td>2016</td><td>Ásia</td><td>Influencers</td></tr>
+<tr><td>Zhang Dayi</td><td>18/11/1987</td><td>2014</td><td>Ásia</td><td>Influencers</td></tr>
+<tr><td>He Tongxue</td><td>05/10/1999</td><td>2019</td><td>Ásia</td><td>Influencers</td></tr>
+<tr><td>Hikakin</td><td>21/04/1989</td><td>2010</td><td>Ásia</td><td>Influencers</td></tr>
+<tr><td>Hajime Syacho</td><td>14/02/1993</td><td>2012</td><td>Ásia</td><td>Influencers</td></tr>
+<tr><td>Naomi Watanabe</td><td>23/10/1987</td><td>2008</td><td>Ásia</td><td>Influencers</td></tr>
+<tr><td>Rola</td><td>30/03/1990</td><td>2007</td><td>Ásia</td><td>Influencers</td></tr>
+<tr><td>Kemio</td><td>16/10/1995</td><td>2013</td><td>Ásia</td><td>Influencers</td></tr>
+<tr><td>Yuka Kinoshita</td><td>04/02/1985</td><td>2014</td><td>Ásia</td><td>Influencers</td></tr>
+<tr><td>Marie Kondo</td><td>09/10/1984</td><td>2011</td><td>Ásia</td><td>Influencers</td></tr>
+<tr><td>Risabae</td><td>13/09/1988</td><td>2015</td><td>Ásia</td><td>Influencers</td></tr>
+<tr><td>Tzuyang</td><td>25/04/1997</td><td>2018</td><td>Ásia</td><td>Influencers</td></tr>
+<tr><td>Banzz</td><td>09/05/1990</td><td>2013</td><td>Ásia</td><td>Influencers</td></tr>
+<tr><td>JFla</td><td>10/06/1987</td><td>2011</td><td>Ásia</td><td>Influencers</td></tr>
+<tr><td>CarryMinati</td><td>12/06/1999</td><td>2014</td><td>Ásia</td><td>Influencers</td></tr>
+<tr><td>Bhuvan Bam</td><td>22/01/1994</td><td>2015</td><td>Ásia</td><td>Influencers</td></tr>
+<tr><td>Ashish Chanchlani</td><td>07/12/1993</td><td>2014</td><td>Ásia</td><td>Influencers</td></tr>
+<tr><td>Prajakta Koli</td><td>27/06/1993</td><td>2015</td><td>Ásia</td><td>Influencers</td></tr>
+<tr><td>Komal Pandey</td><td>18/06/1994</td><td>2017</td><td>Ásia</td><td>Influencers</td></tr>
+<tr><td>Kusha Kapila</td><td>19/09/1989</td><td>2017</td><td>Ásia</td><td>Influencers</td></tr>
+<tr><td>Ranveer Allahbadia</td><td>02/06/1993</td><td>2015</td><td>Ásia</td><td>Influencers</td></tr>
+<tr><td>Gaurav Taneja</td><td>09/07/1986</td><td>2016</td><td>Ásia</td><td>Influencers</td></tr>
+<tr><td>Ria Ricis</td><td>01/07/1995</td><td>2016</td><td>Ásia</td><td>Influencers</td></tr>
+<tr><td>Atta Halilintar</td><td>20/11/1994</td><td>2014</td><td>Ásia</td><td>Influencers</td></tr>
+<tr><td>Raffi Ahmad</td><td>17/02/1987</td><td>2001</td><td>Ásia</td><td>Influencers</td></tr>
+<tr><td>Khaby Lame</td><td>09/03/2000</td><td>2020</td><td>África</td><td>Influencers</td></tr>
+<tr><td>Elsa Majimbo</td><td>29/06/2001</td><td>2020</td><td>África</td><td>Influencers</td></tr>
+<tr><td>Mark Angel</td><td>27/05/1991</td><td>2013</td><td>África</td><td>Influencers</td></tr>
+<tr><td>Emmanuella Samuel</td><td>22/07/2010</td><td>2015</td><td>África</td><td>Influencers</td></tr>
+<tr><td>Broda Shaggi</td><td>06/07/1993</td><td>2017</td><td>África</td><td>Influencers</td></tr>
+<tr><td>Mr Macaroni</td><td>03/05/1993</td><td>2019</td><td>África</td><td>Influencers</td></tr>
+<tr><td>Taaooma</td><td>28/02/1999</td><td>2016</td><td>África</td><td>Influencers</td></tr>
+<tr><td>Sabinus</td><td>30/01/1995</td><td>2019</td><td>África</td><td>Influencers</td></tr>
+<tr><td>Toke Makinwa</td><td>03/11/1984</td><td>2010</td><td>África</td><td>Influencers</td></tr>
+<tr><td>Dimma Umeh</td><td>26/05/1990</td><td>2012</td><td>África</td><td>Influencers</td></tr>
+<tr><td>Jackie Aina</td><td>04/08/1987</td><td>2009</td><td>África</td><td>Influencers</td></tr>
+<tr><td>Patricia Bright</td><td>26/01/1987</td><td>2010</td><td>África</td><td>Influencers</td></tr>
+<tr><td>Mihlali Ndamase</td><td>29/11/1996</td><td>2016</td><td>África</td><td>Influencers</td></tr>
+<tr><td>Bonang Matheba</td><td>25/06/1987</td><td>2007</td><td>África</td><td>Influencers</td></tr>
+<tr><td>Casper Lee</td><td>09/06/1994</td><td>2011</td><td>África</td><td>Influencers</td></tr>
+<tr><td>Lasizwe Dambuza</td><td>19/07/1998</td><td>2017</td><td>África</td><td>Influencers</td></tr>
+<tr><td>Wode Maya</td><td>08/03/1990</td><td>2017</td><td>África</td><td>Influencers</td></tr>
+<tr><td>Kwadwo Sheldon</td><td>14/04/1992</td><td>2018</td><td>África</td><td>Influencers</td></tr>
+<tr><td>Shady Srour</td><td>21/04/1995</td><td>2013</td><td>África</td><td>Influencers</td></tr>
+<tr><td>Ahmed Hassan</td><td>14/12/1991</td><td>2015</td><td>África</td><td>Influencers</td></tr>
+<tr><td>Zainab Mohamed</td><td>10/08/1993</td><td>2016</td><td>África</td><td>Influencers</td></tr>
+<tr><td>Noor Stars</td><td>21/06/1997</td><td>2014</td><td>África</td><td>Influencers</td></tr>
+<tr><td>Narins Beauty</td><td>17/04/2000</td><td>2015</td><td>África</td><td>Influencers</td></tr>
+<tr><td>Sherin Amara</td><td>12/09/1999</td><td>2017</td><td>África</td><td>Influencers</td></tr>
+<tr><td>Mo Vlogs</td><td>08/03/1995</td><td>2013</td><td>África</td><td>Influencers</td></tr>
+<tr><td>Lana Rose</td><td>21/09/1989</td><td>2014</td><td>África</td><td>Influencers</td></tr>
+<tr><td>Azziad Nasenya</td><td>16/06/2000</td><td>2020</td><td>África</td><td>Influencers</td></tr>
+<tr><td>Kabi WaJesus</td><td>11/05/1991</td><td>2017</td><td>África</td><td>Influencers</td></tr>
+<tr><td>Milly WaJesus</td><td>02/08/1993</td><td>2017</td><td>África</td><td>Influencers</td></tr>
+<tr><td>Kayla Itsines</td><td>21/05/1991</td><td>2014</td><td>Oceania</td><td>Influencers</td></tr>
+<tr><td>Tammy Hembrow</td><td>22/04/1994</td><td>2014</td><td>Oceania</td><td>Influencers</td></tr>
+<tr><td>Chloe Ting</td><td>09/04/1986</td><td>2016</td><td>Oceania</td><td>Influencers</td></tr>
+<tr><td>Sarah's Day</td><td>27/08/1992</td><td>2013</td><td>Oceania</td><td>Influencers</td></tr>
+<tr><td>LazarBeam</td><td>14/12/1994</td><td>2015</td><td>Oceania</td><td>Influencers</td></tr>
+<tr><td>Lachlan</td><td>25/08/1995</td><td>2013</td><td>Oceania</td><td>Influencers</td></tr>
+<tr><td>Muselk</td><td>13/12/1994</td><td>2013</td><td>Oceania</td><td>Influencers</td></tr>
+<tr><td>Loserfruit</td><td>22/02/1993</td><td>2013</td><td>Oceania</td><td>Influencers</td></tr>
+<tr><td>Crayator</td><td>06/03/1992</td><td>2015</td><td>Oceania</td><td>Influencers</td></tr>
+<tr><td>Fresh</td><td>18/05/2002</td><td>2018</td><td>Oceania</td><td>Influencers</td></tr>
+<tr><td>Liam Dowling</td><td>11/04/1996</td><td>2019</td><td>Oceania</td><td>Influencers</td></tr>
+<tr><td>Jackson O'Doherty</td><td>19/07/1994</td><td>2015</td><td>Oceania</td><td>Influencers</td></tr>
+<tr><td>Shammi</td><td>12/01/1993</td><td>2014</td><td>Oceania</td><td>Influencers</td></tr>
+<tr><td>Marty and Michael</td><td>15/06/1991</td><td>2014</td><td>Oceania</td><td>Influencers</td></tr>
+<tr><td>The Inspired Unemployed</td><td>04/09/1994</td><td>2019</td><td>Oceania</td><td>Influencers</td></tr>
+<tr><td>Bridey Drake</td><td>08/11/1997</td><td>2018</td><td>Oceania</td><td>Influencers</td></tr>
+<tr><td>Cartia Mallan</td><td>15/08/1998</td><td>2014</td><td>Oceania</td><td>Influencers</td></tr>
+<tr><td>Shani Grimmond</td><td>22/07/1997</td><td>2013</td><td>Oceania</td><td>Influencers</td></tr>
+<tr><td>Samantha Harvey</td><td>17/05/1993</td><td>2016</td><td>Oceania</td><td>Influencers</td></tr>
+<tr><td>Lauren Curtis</td><td>14/01/1993</td><td>2011</td><td>Oceania</td><td>Influencers</td></tr>
+<tr><td>Brittney Lee Saunders</td><td>19/09/1992</td><td>2012</td><td>Oceania</td><td>Influencers</td></tr>
+<tr><td>Lily Brown</td><td>03/02/1996</td><td>2015</td><td>Oceania</td><td>Influencers</td></tr>
+<tr><td>Steph Claire Smith</td><td>13/01/1994</td><td>2013</td><td>Oceania</td><td>Influencers</td></tr>
+<tr><td>Laura Henshaw</td><td>08/12/1992</td><td>2014</td><td>Oceania</td><td>Influencers</td></tr>
+<tr><td>Ashy Bines</td><td>14/11/1988</td><td>2012</td><td>Oceania</td><td>Influencers</td></tr>
+<tr><td>Emily Skye</td><td>06/01/1985</td><td>2011</td><td>Oceania</td><td>Influencers</td></tr>
+<tr><td>Simone Anderson</td><td>18/07/1991</td><td>2014</td><td>Oceania</td><td>Influencers</td></tr>
+<tr><td>Shannon Harris</td><td>24/03/1992</td><td>2010</td><td>Oceania</td><td>Influencers</td></tr>
+<tr><td>Jamie Curry</td><td>05/07/1996</td><td>2012</td><td>Oceania</td><td>Influencers</td></tr>
+<tr><td>Thomas Edison</td><td>11/02/1847</td><td>1879</td><td>América</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Nikola Tesla</td><td>10/07/1856</td><td>1888</td><td>América</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Alexander Graham Bell</td><td>03/03/1847</td><td>1876</td><td>América</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Benjamin Franklin</td><td>17/01/1706</td><td>1752</td><td>América</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Henry Ford</td><td>30/07/1863</td><td>1908</td><td>América</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Orville Wright</td><td>19/08/1871</td><td>1903</td><td>América</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Wilbur Wright</td><td>16/04/1867</td><td>1903</td><td>América</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Robert Oppenheimer</td><td>22/04/1904</td><td>1945</td><td>América</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Richard Feynman</td><td>11/05/1918</td><td>1948</td><td>América</td><td>Cientistas e Inventores</td></tr>
+<tr><td>John von Neumann</td><td>28/12/1903</td><td>1945</td><td>América</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Claude Shannon</td><td>30/04/1916</td><td>1948</td><td>América</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Grace Hopper</td><td>09/12/1906</td><td>1952</td><td>América</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Bill Gates</td><td>28/10/1955</td><td>1975</td><td>América</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Linus Pauling</td><td>28/02/1901</td><td>1931</td><td>América</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Robert Goddard</td><td>05/10/1882</td><td>1926</td><td>América</td><td>Cientistas e Inventores</td></tr>
+<tr><td>George Washington Carver</td><td>12/07/1864</td><td>1896</td><td>América</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Samuel Morse</td><td>27/04/1791</td><td>1837</td><td>América</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Eli Whitney</td><td>08/12/1765</td><td>1793</td><td>América</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Jonas Salk</td><td>28/10/1914</td><td>1955</td><td>América</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Barbara McClintock</td><td>16/06/1902</td><td>1948</td><td>América</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Edwin Hubble</td><td>20/11/1889</td><td>1924</td><td>América</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Carl Sagan</td><td>09/11/1934</td><td>1973</td><td>América</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Vint Cerf</td><td>23/06/1943</td><td>1974</td><td>América</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Dennis Ritchie</td><td>09/09/1941</td><td>1972</td><td>América</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Ken Thompson</td><td>04/02/1943</td><td>1969</td><td>América</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Santos Dumont</td><td>20/07/1873</td><td>1901</td><td>América</td><td>Cientistas e Inventores</td></tr>
+<tr><td>César Lattes</td><td>11/07/1924</td><td>1947</td><td>América</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Oswaldo Cruz</td><td>05/08/1872</td><td>1903</td><td>América</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Carlos Chagas</td><td>09/07/1879</td><td>1909</td><td>América</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Albert Einstein</td><td>14/03/1879</td><td>1905</td><td>Europa</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Marie Curie</td><td>07/11/1867</td><td>1898</td><td>Europa</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Isaac Newton</td><td>04/01/1643</td><td>1687</td><td>Europa</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Galileo Galilei</td><td>15/02/1564</td><td>1609</td><td>Europa</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Charles Darwin</td><td>12/02/1809</td><td>1859</td><td>Europa</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Michael Faraday</td><td>22/09/1791</td><td>1831</td><td>Europa</td><td>Cientistas e Inventores</td></tr>
+<tr><td>James Clerk Maxwell</td><td>13/06/1831</td><td>1865</td><td>Europa</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Louis Pasteur</td><td>27/12/1822</td><td>1862</td><td>Europa</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Alan Turing</td><td>23/06/1912</td><td>1936</td><td>Europa</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Tim Berners-Lee</td><td>08/06/1955</td><td>1989</td><td>Europa</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Ada Lovelace</td><td>10/12/1815</td><td>1843</td><td>Europa</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Charles Babbage</td><td>26/12/1791</td><td>1822</td><td>Europa</td><td>Cientistas e Inventores</td></tr>
+<tr><td>James Watt</td><td>19/01/1736</td><td>1769</td><td>Europa</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Guglielmo Marconi</td><td>25/04/1874</td><td>1895</td><td>Europa</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Alessandro Volta</td><td>18/02/1745</td><td>1800</td><td>Europa</td><td>Cientistas e Inventores</td></tr>
+<tr><td>André-Marie Ampère</td><td>20/01/1775</td><td>1820</td><td>Europa</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Georg Ohm</td><td>16/03/1789</td><td>1827</td><td>Europa</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Max Planck</td><td>23/04/1858</td><td>1900</td><td>Europa</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Niels Bohr</td><td>07/10/1885</td><td>1913</td><td>Europa</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Werner Heisenberg</td><td>05/12/1901</td><td>1925</td><td>Europa</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Erwin Schrödinger</td><td>12/08/1887</td><td>1926</td><td>Europa</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Dmitri Mendeleev</td><td>08/02/1834</td><td>1869</td><td>Europa</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Alfred Nobel</td><td>21/10/1833</td><td>1867</td><td>Europa</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Wilhelm Röntgen</td><td>27/03/1845</td><td>1895</td><td>Europa</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Alexander Fleming</td><td>06/08/1881</td><td>1928</td><td>Europa</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Rosalind Franklin</td><td>25/07/1920</td><td>1953</td><td>Europa</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Francis Crick</td><td>08/06/1916</td><td>1953</td><td>Europa</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Stephen Hawking</td><td>08/01/1942</td><td>1974</td><td>Europa</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Linus Torvalds</td><td>28/12/1969</td><td>1991</td><td>Europa</td><td>Cientistas e Inventores</td></tr>
+<tr><td>C. V. Raman</td><td>07/11/1888</td><td>1928</td><td>Ásia</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Satyendra Nath Bose</td><td>01/01/1894</td><td>1924</td><td>Ásia</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Srinivasa Ramanujan</td><td>22/12/1887</td><td>1913</td><td>Ásia</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Homi J. Bhabha</td><td>30/10/1909</td><td>1948</td><td>Ásia</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Vikram Sarabhai</td><td>12/08/1919</td><td>1962</td><td>Ásia</td><td>Cientistas e Inventores</td></tr>
+<tr><td>A. P. J. Abdul Kalam</td><td>15/10/1931</td><td>1980</td><td>Ásia</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Jagadish Chandra Bose</td><td>30/11/1858</td><td>1895</td><td>Ásia</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Meghnad Saha</td><td>06/10/1893</td><td>1920</td><td>Ásia</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Subrahmanyan Chandrasekhar</td><td>19/10/1910</td><td>1930</td><td>Ásia</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Har Gobind Khorana</td><td>09/01/1922</td><td>1968</td><td>Ásia</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Venkatraman Ramakrishnan</td><td>01/04/1952</td><td>2009</td><td>Ásia</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Tu Youyou</td><td>30/12/1930</td><td>1972</td><td>Ásia</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Qian Xuesen</td><td>11/12/1911</td><td>1955</td><td>Ásia</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Yuan Longping</td><td>07/09/1930</td><td>1973</td><td>Ásia</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Chen-Ning Yang</td><td>01/10/1922</td><td>1956</td><td>Ásia</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Tsung-Dao Lee</td><td>24/11/1926</td><td>1956</td><td>Ásia</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Chien-Shiung Wu</td><td>31/05/1912</td><td>1956</td><td>Ásia</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Charles K. Kao</td><td>04/11/1933</td><td>1966</td><td>Ásia</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Hideki Yukawa</td><td>23/01/1907</td><td>1935</td><td>Ásia</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Sin-Itiro Tomonaga</td><td>31/03/1906</td><td>1943</td><td>Ásia</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Leo Esaki</td><td>12/03/1925</td><td>1957</td><td>Ásia</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Susumu Tonegawa</td><td>05/09/1939</td><td>1976</td><td>Ásia</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Shinya Yamanaka</td><td>04/09/1962</td><td>2006</td><td>Ásia</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Yoshinori Ohsumi</td><td>09/02/1945</td><td>1992</td><td>Ásia</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Tasuku Honjo</td><td>27/01/1942</td><td>1992</td><td>Ásia</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Akira Yoshino</td><td>30/01/1948</td><td>1985</td><td>Ásia</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Shuji Nakamura</td><td>22/05/1954</td><td>1993</td><td>Ásia</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Isamu Akasaki</td><td>30/01/1929</td><td>1989</td><td>Ásia</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Hiroshi Amano</td><td>11/09/1960</td><td>1989</td><td>Ásia</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Ahmed Zewail</td><td>26/02/1946</td><td>1999</td><td>África</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Mostafa El-Sayed</td><td>08/05/1933</td><td>1960</td><td>África</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Farouk El-Baz</td><td>02/01/1938</td><td>1969</td><td>África</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Magdi Yacoub</td><td>16/11/1935</td><td>1980</td><td>África</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Ali Moustafa Mosharafa</td><td>11/07/1898</td><td>1923</td><td>África</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Sameera Moussa</td><td>03/03/1917</td><td>1948</td><td>África</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Christiaan Barnard</td><td>08/11/1922</td><td>1967</td><td>África</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Max Theiler</td><td>30/01/1899</td><td>1937</td><td>África</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Allan Cormack</td><td>23/02/1924</td><td>1963</td><td>África</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Aaron Klug</td><td>11/08/1926</td><td>1982</td><td>África</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Sydney Brenner</td><td>13/01/1927</td><td>1961</td><td>África</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Michael Levitt</td><td>09/05/1947</td><td>1976</td><td>África</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Mark Shuttleworth</td><td>18/09/1973</td><td>1999</td><td>África</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Elon Musk</td><td>28/06/1971</td><td>1999</td><td>África</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Philip Emeagwali</td><td>23/08/1954</td><td>1989</td><td>África</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Bartholomew Nnaji</td><td>13/07/1956</td><td>1991</td><td>África</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Cheikh Anta Diop</td><td>29/12/1923</td><td>1954</td><td>África</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Wangari Maathai</td><td>01/04/1940</td><td>1977</td><td>África</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Thomas Odhiambo</td><td>04/02/1931</td><td>1970</td><td>África</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Calestous Juma</td><td>09/06/1953</td><td>1988</td><td>África</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Tebello Nyokong</td><td>20/10/1951</td><td>1992</td><td>África</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Quarraisha Abdool Karim</td><td>20/03/1960</td><td>1990</td><td>África</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Salim Abdool Karim</td><td>29/07/1960</td><td>1990</td><td>África</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Glenda Gray</td><td>14/12/1962</td><td>1996</td><td>África</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Himla Soodyall</td><td>15/06/1963</td><td>1992</td><td>África</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Rachid Yazami</td><td>16/04/1953</td><td>1980</td><td>África</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Moncef Slaoui</td><td>22/07/1959</td><td>1998</td><td>África</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Claude Cohen-Tannoudji</td><td>01/04/1933</td><td>1973</td><td>África</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Serge Haroche</td><td>11/09/1944</td><td>1996</td><td>África</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Howard Florey</td><td>24/09/1898</td><td>1940</td><td>Oceania</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Ernest Rutherford</td><td>30/08/1871</td><td>1898</td><td>Oceania</td><td>Cientistas e Inventores</td></tr>
+<tr><td>William Lawrence Bragg</td><td>31/03/1890</td><td>1913</td><td>Oceania</td><td>Cientistas e Inventores</td></tr>
+<tr><td>William Henry Bragg</td><td>02/07/1862</td><td>1913</td><td>Oceania</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Macfarlane Burnet</td><td>03/09/1899</td><td>1949</td><td>Oceania</td><td>Cientistas e Inventores</td></tr>
+<tr><td>John Eccles</td><td>27/01/1903</td><td>1951</td><td>Oceania</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Alexander Prokhorov</td><td>11/07/1916</td><td>1955</td><td>Oceania</td><td>Cientistas e Inventores</td></tr>
+<tr><td>John Cornforth</td><td>07/09/1917</td><td>1965</td><td>Oceania</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Peter Doherty</td><td>15/10/1940</td><td>1974</td><td>Oceania</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Barry Marshall</td><td>30/09/1951</td><td>1982</td><td>Oceania</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Robin Warren</td><td>11/06/1937</td><td>1982</td><td>Oceania</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Elizabeth Blackburn</td><td>26/11/1948</td><td>1985</td><td>Oceania</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Brian Schmidt</td><td>24/02/1967</td><td>1998</td><td>Oceania</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Maurice Wilkins</td><td>15/12/1916</td><td>1953</td><td>Oceania</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Alan MacDiarmid</td><td>14/04/1927</td><td>1977</td><td>Oceania</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Mark Oliphant</td><td>08/10/1901</td><td>1934</td><td>Oceania</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Douglas Mawson</td><td>05/05/1882</td><td>1911</td><td>Oceania</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Lawrence Hargrave</td><td>29/01/1850</td><td>1894</td><td>Oceania</td><td>Cientistas e Inventores</td></tr>
+<tr><td>John O'Sullivan</td><td>13/08/1947</td><td>1992</td><td>Oceania</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Graeme Clark</td><td>16/08/1935</td><td>1978</td><td>Oceania</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Fiona Wood</td><td>02/02/1958</td><td>1992</td><td>Oceania</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Ian Frazer</td><td>06/01/1953</td><td>1991</td><td>Oceania</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Gustav Nossal</td><td>04/06/1931</td><td>1957</td><td>Oceania</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Terence Tao</td><td>17/07/1975</td><td>2000</td><td>Oceania</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Roy Kerr</td><td>16/05/1934</td><td>1963</td><td>Oceania</td><td>Cientistas e Inventores</td></tr>
+<tr><td>William Pickering</td><td>24/12/1910</td><td>1958</td><td>Oceania</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Beatrice Tinsley</td><td>27/01/1941</td><td>1967</td><td>Oceania</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Ruby Payne-Scott</td><td>28/05/1912</td><td>1944</td><td>Oceania</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Helen Quinn</td><td>19/05/1943</td><td>1977</td><td>Oceania</td><td>Cientistas e Inventores</td></tr>
+<tr><td>Martin Luther King Jr.</td><td>15/01/1929</td><td>1955</td><td>América</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Paulo Freire</td><td>19/09/1921</td><td>1968</td><td>América</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Abraham Lincoln</td><td>12/02/1809</td><td>1860</td><td>América</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>George Washington</td><td>22/02/1732</td><td>1775</td><td>América</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Thomas Jefferson</td><td>13/04/1743</td><td>1776</td><td>América</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Franklin D. Roosevelt</td><td>30/01/1882</td><td>1932</td><td>América</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Eleanor Roosevelt</td><td>11/10/1884</td><td>1933</td><td>América</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Rosa Parks</td><td>04/02/1913</td><td>1955</td><td>América</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Malcolm X</td><td>19/05/1925</td><td>1952</td><td>América</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Harriet Tubman</td><td>15/03/1822</td><td>1849</td><td>América</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Frederick Douglass</td><td>14/02/1818</td><td>1845</td><td>América</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Susan B. Anthony</td><td>15/02/1820</td><td>1851</td><td>América</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Cesar Chavez</td><td>31/03/1927</td><td>1962</td><td>América</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Noam Chomsky</td><td>07/12/1928</td><td>1957</td><td>América</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Angela Davis</td><td>26/01/1944</td><td>1969</td><td>América</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Simón Bolívar</td><td>24/07/1783</td><td>1813</td><td>América</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>José de San Martín</td><td>25/02/1778</td><td>1812</td><td>América</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Che Guevara</td><td>14/06/1928</td><td>1959</td><td>América</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Fidel Castro</td><td>13/08/1926</td><td>1959</td><td>América</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Eva Perón</td><td>07/05/1919</td><td>1945</td><td>América</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Salvador Allende</td><td>26/06/1908</td><td>1970</td><td>América</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Rigoberta Menchú</td><td>09/01/1959</td><td>1983</td><td>América</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Oscar Romero</td><td>15/08/1917</td><td>1977</td><td>América</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Zumbi dos Palmares</td><td>20/11/1655</td><td>1678</td><td>América</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Tiradentes</td><td>12/11/1746</td><td>1789</td><td>América</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Milton Santos</td><td>03/05/1926</td><td>1978</td><td>América</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Marielle Franco</td><td>27/07/1979</td><td>2016</td><td>América</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Juscelino Kubitschek</td><td>12/09/1902</td><td>1956</td><td>América</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Darcy Ribeiro</td><td>26/10/1922</td><td>1960</td><td>América</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Simone de Beauvoir</td><td>09/01/1908</td><td>1949</td><td>Europa</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Karl Marx</td><td>05/05/1818</td><td>1848</td><td>Europa</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Friedrich Engels</td><td>28/11/1820</td><td>1845</td><td>Europa</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Jean-Jacques Rousseau</td><td>28/06/1712</td><td>1750</td><td>Europa</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Voltaire</td><td>21/11/1694</td><td>1718</td><td>Europa</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Montesquieu</td><td>18/01/1689</td><td>1748</td><td>Europa</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>John Locke</td><td>29/08/1632</td><td>1689</td><td>Europa</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Adam Smith</td><td>16/06/1723</td><td>1776</td><td>Europa</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Immanuel Kant</td><td>22/04/1724</td><td>1781</td><td>Europa</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Jean-Paul Sartre</td><td>21/06/1905</td><td>1938</td><td>Europa</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Albert Camus</td><td>07/11/1913</td><td>1942</td><td>Europa</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Michel Foucault</td><td>15/10/1926</td><td>1961</td><td>Europa</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Hannah Arendt</td><td>14/10/1906</td><td>1951</td><td>Europa</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Max Weber</td><td>21/04/1864</td><td>1905</td><td>Europa</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Émile Durkheim</td><td>15/04/1858</td><td>1893</td><td>Europa</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Winston Churchill</td><td>30/11/1874</td><td>1940</td><td>Europa</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Charles de Gaulle</td><td>22/11/1890</td><td>1940</td><td>Europa</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Emmeline Pankhurst</td><td>15/07/1858</td><td>1903</td><td>Europa</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Mary Wollstonecraft</td><td>27/04/1759</td><td>1792</td><td>Europa</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Florence Nightingale</td><td>12/05/1820</td><td>1854</td><td>Europa</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Maria Montessori</td><td>31/08/1870</td><td>1907</td><td>Europa</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Jean Piaget</td><td>09/08/1896</td><td>1923</td><td>Europa</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Sigmund Freud</td><td>06/05/1856</td><td>1899</td><td>Europa</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Carl Jung</td><td>26/07/1875</td><td>1912</td><td>Europa</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Bertrand Russell</td><td>18/05/1872</td><td>1903</td><td>Europa</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>George Orwell</td><td>25/06/1903</td><td>1945</td><td>Europa</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Václav Havel</td><td>05/10/1936</td><td>1977</td><td>Europa</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Lech Wałęsa</td><td>29/09/1943</td><td>1980</td><td>Europa</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Mikhail Gorbachev</td><td>02/03/1931</td><td>1985</td><td>Europa</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Mahatma Gandhi</td><td>02/10/1869</td><td>1915</td><td>Ásia</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Jawaharlal Nehru</td><td>14/11/1889</td><td>1929</td><td>Ásia</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>B. R. Ambedkar</td><td>14/04/1891</td><td>1927</td><td>Ásia</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Rabindranath Tagore</td><td>07/05/1861</td><td>1913</td><td>Ásia</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Madre Teresa de Calcutá</td><td>26/08/1910</td><td>1950</td><td>Ásia</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Dalai Lama</td><td>06/07/1935</td><td>1950</td><td>Ásia</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Sun Yat-sen</td><td>12/11/1866</td><td>1911</td><td>Ásia</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Mao Tsé-Tung</td><td>26/12/1893</td><td>1935</td><td>Ásia</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Deng Xiaoping</td><td>22/08/1904</td><td>1978</td><td>Ásia</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Confúcio</td><td>28/09/0551</td><td>0500</td><td>Ásia</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Ho Chi Minh</td><td>19/05/1890</td><td>1945</td><td>Ásia</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Võ Nguyên Giáp</td><td>25/08/1911</td><td>1954</td><td>Ásia</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Aung San Suu Kyi</td><td>19/06/1945</td><td>1988</td><td>Ásia</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Lee Kuan Yew</td><td>16/09/1923</td><td>1959</td><td>Ásia</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Sukarno</td><td>06/06/1901</td><td>1945</td><td>Ásia</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Corazon Aquino</td><td>25/01/1933</td><td>1986</td><td>Ásia</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>José Rizal</td><td>19/06/1861</td><td>1887</td><td>Ásia</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Malala Yousafzai</td><td>12/07/1997</td><td>2012</td><td>Ásia</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Muhammad Yunus</td><td>28/06/1940</td><td>1976</td><td>Ásia</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Sheikh Mujibur Rahman</td><td>17/03/1920</td><td>1971</td><td>Ásia</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Mustafa Kemal Atatürk</td><td>19/05/1881</td><td>1919</td><td>Ásia</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>David Ben-Gurion</td><td>16/10/1886</td><td>1948</td><td>Ásia</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Golda Meir</td><td>03/05/1898</td><td>1969</td><td>Ásia</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Yitzhak Rabin</td><td>01/03/1922</td><td>1974</td><td>Ásia</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Yasser Arafat</td><td>24/08/1929</td><td>1969</td><td>Ásia</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Edward Said</td><td>01/11/1935</td><td>1978</td><td>Ásia</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Shirin Ebadi</td><td>21/06/1947</td><td>2003</td><td>Ásia</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Narges Mohammadi</td><td>21/04/1972</td><td>2011</td><td>Ásia</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Liu Xiaobo</td><td>28/12/1955</td><td>1989</td><td>Ásia</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Nelson Mandela</td><td>18/07/1918</td><td>1964</td><td>África</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Desmond Tutu</td><td>07/10/1931</td><td>1984</td><td>África</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Steve Biko</td><td>18/12/1946</td><td>1969</td><td>África</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Winnie Madikizela-Mandela</td><td>26/09/1936</td><td>1962</td><td>África</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Oliver Tambo</td><td>27/10/1917</td><td>1960</td><td>África</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Albert Luthuli</td><td>23/10/1898</td><td>1952</td><td>África</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Miriam Tlali</td><td>11/11/1933</td><td>1975</td><td>África</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Kwame Nkrumah</td><td>21/09/1909</td><td>1957</td><td>África</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Kofi Annan</td><td>08/04/1938</td><td>1997</td><td>África</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Patrice Lumumba</td><td>02/07/1925</td><td>1960</td><td>África</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Thomas Sankara</td><td>21/12/1949</td><td>1983</td><td>África</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Julius Nyerere</td><td>13/04/1922</td><td>1961</td><td>África</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Jomo Kenyatta</td><td>20/10/1897</td><td>1963</td><td>África</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Haile Selassie</td><td>23/07/1892</td><td>1930</td><td>África</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Kenneth Kaunda</td><td>28/04/1924</td><td>1964</td><td>África</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Samora Machel</td><td>29/09/1933</td><td>1975</td><td>África</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Amílcar Cabral</td><td>12/09/1924</td><td>1956</td><td>África</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Agostinho Neto</td><td>17/09/1922</td><td>1975</td><td>África</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Léopold Sédar Senghor</td><td>09/10/1906</td><td>1960</td><td>África</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Frantz Fanon</td><td>20/07/1925</td><td>1952</td><td>África</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Chinua Achebe</td><td>16/11/1930</td><td>1958</td><td>África</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Wole Soyinka</td><td>13/07/1934</td><td>1960</td><td>África</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Ngũgĩ wa Thiong'o</td><td>05/01/1938</td><td>1964</td><td>África</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Nawal El Saadawi</td><td>27/10/1931</td><td>1972</td><td>África</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Gamal Abdel Nasser</td><td>15/01/1918</td><td>1952</td><td>África</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Anwar Sadat</td><td>25/12/1918</td><td>1970</td><td>África</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Boutros Boutros-Ghali</td><td>14/11/1922</td><td>1992</td><td>África</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Ellen Johnson Sirleaf</td><td>29/10/1938</td><td>2006</td><td>África</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Leymah Gbowee</td><td>01/02/1972</td><td>2003</td><td>África</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Kate Sheppard</td><td>10/03/1847</td><td>1893</td><td>Oceania</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Jacinda Ardern</td><td>26/07/1980</td><td>2017</td><td>Oceania</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Gough Whitlam</td><td>11/07/1916</td><td>1972</td><td>Oceania</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Bob Hawke</td><td>09/12/1929</td><td>1983</td><td>Oceania</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Paul Keating</td><td>18/01/1944</td><td>1991</td><td>Oceania</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>John Curtin</td><td>08/01/1885</td><td>1941</td><td>Oceania</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Robert Menzies</td><td>20/12/1894</td><td>1939</td><td>Oceania</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Julia Gillard</td><td>29/09/1961</td><td>2010</td><td>Oceania</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Kevin Rudd</td><td>21/09/1957</td><td>2007</td><td>Oceania</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Eddie Mabo</td><td>29/06/1936</td><td>1992</td><td>Oceania</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Vincent Lingiari</td><td>15/06/1908</td><td>1966</td><td>Oceania</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Charles Perkins</td><td>16/06/1936</td><td>1965</td><td>Oceania</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Lowitja O'Donoghue</td><td>01/08/1932</td><td>1976</td><td>Oceania</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Noel Pearson</td><td>25/06/1965</td><td>1993</td><td>Oceania</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Pat Dodson</td><td>29/01/1948</td><td>1991</td><td>Oceania</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Germaine Greer</td><td>29/01/1939</td><td>1970</td><td>Oceania</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Vida Goldstein</td><td>13/04/1869</td><td>1903</td><td>Oceania</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Edith Cowan</td><td>02/08/1861</td><td>1921</td><td>Oceania</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>H. V. Evatt</td><td>30/04/1894</td><td>1948</td><td>Oceania</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Michael Joseph Savage</td><td>23/03/1872</td><td>1935</td><td>Oceania</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Peter Fraser</td><td>28/08/1884</td><td>1940</td><td>Oceania</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Norman Kirk</td><td>06/01/1923</td><td>1972</td><td>Oceania</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>David Lange</td><td>04/08/1942</td><td>1984</td><td>Oceania</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Helen Clark</td><td>26/02/1950</td><td>1999</td><td>Oceania</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Apirana Ngata</td><td>03/07/1874</td><td>1905</td><td>Oceania</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Whina Cooper</td><td>09/12/1895</td><td>1975</td><td>Oceania</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Te Puea Hērangi</td><td>09/11/1883</td><td>1921</td><td>Oceania</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Tāme Iti</td><td>19/06/1952</td><td>1972</td><td>Oceania</td><td>Líderes e Pensadores Sociais</td></tr>
+<tr><td>Julian Assange</td><td>03/07/1971</td><td>2010</td><td>Oceania</td><td>Líderes e Pensadores Sociais</td></tr>
 </body>
 </html>

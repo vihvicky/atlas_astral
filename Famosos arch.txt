@@ -1,0 +1,1127 @@
+﻿1. Michael Jackson;29/08/1958;1969;Cantores;América#
+2. Elvis Presley;08/01/1935;1956;Cantores;América#
+3. Bob Dylan;24/05/1941;1963;Cantores;América#
+4. Madonna;16/08/1958;1984;Cantores;América#
+5. Prince;07/06/1958;1979;Cantores;América#
+6. Whitney Houston;09/08/1963;1985;Cantores;América#
+7. Beyoncé;04/09/1981;1997;Cantores;América#
+8. Stevie Wonder;13/05/1950;1963;Cantores;América#
+9. Aretha Franklin;25/03/1942;1967;Cantores;América#
+10. Frank Sinatra;12/12/1915;1940;Cantores;América#
+11. Ray Charles;23/09/1930;1954;Cantores;América#
+12. Bruce Springsteen;23/09/1949;1975;Cantores;América#
+13. Celine Dion;30/03/1968;1981;Cantores;América#
+14. Shakira;02/02/1977;1996;Cantores;América#
+15. Gilberto Gil;26/06/1942;1967;Cantores;América#
+16. Caetano Veloso;07/08/1942;1967;Cantores;América#
+17. Roberto Carlos;19/04/1941;1965;Cantores;América#
+18. Chico Buarque;19/06/1944;1966;Cantores;América#
+19. Elis Regina;17/03/1945;1965;Cantores;América#
+20. Tom Jobim;25/01/1927;1956;Cantores;América#
+ 21. Anitta;30/03/1993;2013;Cantores;América#
+22. Luis Miguel;19/04/1970;1982;Cantores;América# 
+23. Gloria Estefan;01/09/1957;1985;Cantores;América#
+24. Ricky Martin;24/12/1971;1984;Cantores;América#
+25. Mercedes Sosa;09/07/1935;1965;Cantores;América#
+26. Selena Quintanilla;16/04/1971;1987;Cantores;América#
+27. Bob Marley;06/02/1945;1962;Cantores;América#
+28. Rihanna;20/02/1988;2005;Cantores;América#
+29. Eminem;17/10/1972;1999;Cantores;América#
+
+1.Freddie Mercury;05/09/1946;1974;Cantores;Europa#
+2.John Lennon;09/10/1940;1962;Cantores;Europa#
+3.Paul McCartney;18/06/1942;1963;Cantores;Europa#
+4.Mick Jagger;26/07/1943;1962;Cantores;Europa
+5.David Bowie;08/01/1947;1969;Cantores;Europa
+6.Elton John;25/03/1947;1970;Cantores;Europa
+7.Adele;05/05/1988;2008;Cantores;Europa
+8.Edith Piaf;19/12/1915;1936;Cantores;Europa
+9.Charles Aznavour;22/05/1924;1946;Cantores;Europa
+10.Jacques Brel;08/04/1929;1953;Cantores;Europa
+11.Björk;21/11/1965;1993;Cantores;Europa
+12.Luciano Pavarotti;12/10/1935;1961;Cantores;Europa
+13.Andrea Bocelli;22/09/1958;1994;Cantores;Europa
+14.Ed Sheeran;17/02/1991;2011;Cantores;Europa
+15.Robert Plant;20/08/1948;1968;Cantores;Europa
+16.Rod Stewart;10/01/1945;1969;Cantores;Europa
+17.Sting;02/10/1951;1978;Cantores;Europa
+18.Phil Collins;30/01/1951;1981;Cantores;Europa
+19.George Michael;25/06/1963;1982;Cantores;Europa
+20.Annie Lennox;25/12/1954;1983;Cantores;Europa
+21.Bono;10/05/1960;1980;Cantores;Europa
+22.Dua Lipa;22/08/1995;2015;Cantores;Europa
+23.Mina;25/03/1940;1958;Cantores;Europa
+24.Joan Manuel Serrat;27/12/1943;1965;Cantores;Europa
+25.Amy Winehouse;14/09/1983;2003;Cantores;Europa
+26.Johnny Hallyday;15/06/1943;1960;Cantores;Europa
+27.Ozzy Osbourne;03/12/1948;1970;Cantores;Europa
+28.Maria Callas;02/12/1923;1947;Cantores;Europa
+29.Enya;17/05/1961;1986;Cantores;Europa
+
+1.Jay Chou;18/01/1979;2000;Cantores;Ásia
+2.Teresa Teng;29/01/1953;1967;Cantores;Ásia
+3.Faye Wong;08/08/1969;1987;Cantores;Ásia
+4.Jacky Cheung;10/07/1961;1984;Cantores;Ásia
+5.Andy Lau;27/09/1961;1981;Cantores;Ásia
+6.Leslie Cheung;12/09/1956;1977;Cantores;Ásia
+7.Jolin Tsai;15/09/1980;1999;Cantores;Ásia
+8.JJ Lin;27/03/1981;2003;Cantores;Ásia
+9.Lata Mangeshkar;28/09/1929;1948;Cantores;Ásia
+10.Kishore Kumar;04/08/1929;1948;Cantores;Ásia
+11.Mohammed Rafi;24/12/1924;1944;Cantores;Ásia
+12.Asha Bhosle;08/09/1933;1948;Cantores;Ásia
+13.A. R. Rahman;06/01/1967;1992;Cantores;Ásia
+14.Arijit Singh;25/04/1987;2013;Cantores;Ásia
+15.Shreya Ghoshal;12/03/1984;2002;Cantores;Ásia
+16.Sonu Nigam;30/07/1973;1990;Cantores;Ásia
+17.Nusrat Fateh Ali Khan;13/10/1948;1971;Cantores;Ásia
+18.Psy;31/12/1977;2012;Cantores;Ásia
+19.IU;16/05/1993;2008;Cantores;Ásia
+20.Rain;25/06/1982;2002;Cantores;Ásia
+21.BoA;05/11/1986;2000;Cantores;Ásia
+22.Kyu Sakamoto;10/11/1941;1961;Cantores;Ásia
+23.Hikaru Utada;19/01/1983;1998;Cantores;Ásia
+24.Ayumi Hamasaki;02/10/1978;1998;Cantores;Ásia
+25.Namie Amuro;20/09/1977;1992;Cantores;Ásia
+26.Seiko Matsuda;10/03/1962;1980;Cantores;Ásia
+27.Hibari Misora;29/05/1937;1949;Cantores;Ásia
+28.Dimash Kudaibergen;24/05/1994;2015;Cantores;Ásia
+29.Fairuz;21/11/1935;1957;Cantores;Ásia
+
+1.Miriam Makeba;04/03/1932;1960;Cantores;África
+2.Fela Kuti;15/10/1938;1969;Cantores;África
+3.Youssou N'Dour;01/10/1959;1984;Cantores;África
+4.Salif Keita;25/08/1949;1973;Cantores;África
+5.Angélique Kidjo;14/07/1960;1991;Cantores;África
+6.Cesária Évora;27/08/1941;1988;Cantores;África
+7.Umm Kulthum;31/12/1898;1926;Cantores;África
+8.Hugh Masekela;04/04/1939;1960;Cantores;África
+9.Joseph Shabalala;28/08/1941;1973;Cantores;África
+10.Burna Boy;02/07/1991;2012;Cantores;África
+11.Wizkid;16/07/1990;2010;Cantores;África
+12.Davido;21/11/1992;2011;Cantores;África
+13.King Sunny Adé;22/09/1946;1967;Cantores;África
+14.Franco Luambo;06/07/1938;1956;Cantores;África
+15.Papa Wemba;14/06/1949;1969;Cantores;África
+16.Tabu Ley Rochereau;13/11/1940;1959;Cantores;África
+17.Manu Dibango;12/12/1933;1972;Cantores;África
+18.Ali Farka Touré;31/10/1939;1976;Cantores;África
+19.Oumou Sangaré;25/02/1968;1989;Cantores;África
+20.Amr Diab;11/10/1961;1983;Cantores;África
+21.Abdel Halim Hafez;21/06/1929;1952;Cantores;África
+22.Mohamed Abdel Wahab;13/03/1902;1924;Cantores;África
+23.Khaled;29/02/1960;1986;Cantores;África
+24.Rachid Taha;18/09/1958;1981;Cantores;África
+25.Yemi Alade;13/03/1989;2014;Cantores;África
+26.Brenda Fassie;03/11/1964;1983;Cantores;África
+27.Lucky Dube;03/08/1964;1984;Cantores;África
+28.Rokia Traoré;24/01/1974;1998;Cantores;África
+29.Mory Kanté;29/03/1950;1987;Cantores;África
+
+1.Kylie Minogue;28/05/1968;1987;Cantores;Oceania
+2.Olivia Newton-John;26/09/1948;1971;Cantores;Oceania
+3.Natalie Imbruglia;04/02/1975;1997;Cantores;Oceania
+4.Sia;18/12/1975;2014;Cantores;Oceania
+5.Keith Urban;26/10/1967;1999;Cantores;Oceania
+6.Nick Cave;22/09/1957;1983;Cantores;Oceania
+7.Bon Scott;09/07/1946;1974;Cantores;Oceania
+8.Angus Young;31/03/1955;1973;Cantores;Oceania
+9.Lorde;07/11/1996;2013;Cantores;Oceania
+10.Tina Arena;01/11/1967;1994;Cantores;Oceania
+11.Delta Goodrem;09/11/1984;2003;Cantores;Oceania
+12.Darren Hayes;08/05/1972;1997;Cantores;Oceania
+13.Colin Hay;29/06/1953;1981;Cantores;Oceania
+14.Gotye;21/05/1980;2011;Cantores;Oceania
+15.Kevin Parker;20/01/1986;2010;Cantores;Oceania
+16.Iggy Azalea;07/06/1990;2014;Cantores;Oceania
+17.Helen Reddy;25/10/1941;1971;Cantores;Oceania
+18.Rick Springfield;23/08/1949;1981;Cantores;Oceania
+19.Michael Hutchence;22/01/1960;1987;Cantores;Oceania
+20.Peter Allen;10/02/1944;1970;Cantores;Oceania
+21.Jimmy Barnes;28/04/1956;1978;Cantores;Oceania
+22.Guy Sebastian;26/10/1981;2003;Cantores;Oceania
+23.Jessica Mauboy;04/08/1989;2006;Cantores;Oceania
+24.Troye Sivan;05/06/1995;2014;Cantores;Oceania
+25.Flume;05/11/1991;2012;Cantores;Oceania
+26.Luke Hemmings;16/07/1996;2011;Cantores;Oceania
+27.Neil Finn;27/05/1958;1979;Cantores;Oceania
+28.Dave Dobbyn;03/01/1957;1982;Cantores;Oceania
+29.Kiri Te Kanawa;06/03/1944;1971;Cantores;Oceania
+
+
+
+
+ 1.Pelé;23/10/1940;1958;Jogadores de Futebol;América
+2.Diego Maradona;30/10/1960;1976;Jogadores de Futebol;América
+3.Lionel Messi;24/06/1987;2004;Jogadores de Futebol;América
+4.Garrincha;28/10/1933;1953;Jogadores de Futebol;América
+5.Zico;03/03/1953;1971;Jogadores de Futebol;América
+6.Romário;29/01/1966;1985;Jogadores de Futebol;América
+7.Ronaldo Nazário;18/09/1976;1994;Jogadores de Futebol;América
+8.Ronaldinho Gaúcho;21/03/1980;1998;Jogadores de Futebol;América
+9.Neymar;05/02/1992;2009;Jogadores de Futebol;América
+10.Cafu;07/06/1970;1990;Jogadores de Futebol;América
+11.Roberto Carlos;10/04/1973;1992;Jogadores de Futebol;América
+12.Rivaldo;19/04/1972;1992;Jogadores de Futebol;América
+13.Kaká;22/04/1982;2001;Jogadores de Futebol;América
+14.Sócrates;19/02/1954;1974;Jogadores de Futebol;América
+15.Jairzinho;25/12/1944;1964;Jogadores de Futebol;América
+16.Carlos Alberto Torres;17/07/1944;1964;Jogadores de Futebol;América
+17.Didi;08/10/1928;1949;Jogadores de Futebol;América
+18.Falcão;16/10/1953;1973;Jogadores de Futebol;América
+19.Mario Kempes;15/07/1954;1973;Jogadores de Futebol;América
+20.Daniel Passarella;25/05/1953;1974;Jogadores de Futebol;América
+21.Gabriel Batistuta;01/02/1969;1988;Jogadores de Futebol;América
+22.Juan Román Riquelme;24/06/1978;1996;Jogadores de Futebol;América
+23.Luis Suárez;24/01/1987;2005;Jogadores de Futebol;América
+24.Enzo Francescoli;12/11/1961;1982;Jogadores de Futebol;América
+25.Hugo Sánchez;11/07/1958;1976;Jogadores de Futebol;América
+26.Carlos Valderrama;02/09/1961;1981;Jogadores de Futebol;América
+27.Iván Zamorano;18/01/1967;1985;Jogadores de Futebol;América
+28.Landon Donovan;04/03/1982;2001;Jogadores de Futebol;América
+29.Alexis Sánchez;19/12/1988;2006;Jogadores de Futebol;América
+
+1.Johan Cruyff;25/04/1947;1971;Jogadores de Futebol;Europa
+2.Franz Beckenbauer;11/09/1945;1964;Jogadores de Futebol;Europa
+3.Michel Platini;21/06/1955;1972;Jogadores de Futebol;Europa
+4.Zinedine Zidane;23/06/1972;1989;Jogadores de Futebol;Europa
+5.Cristiano Ronaldo;05/02/1985;2002;Jogadores de Futebol;Europa
+6.Ferenc Puskás;02/04/1927;1950;Jogadores de Futebol;Europa
+7.Bobby Charlton;11/10/1938;1956;Jogadores de Futebol;Europa
+8.Gerd Müller;03/11/1945;1964;Jogadores de Futebol;Europa
+9.Marco van Basten;31/10/1964;1981;Jogadores de Futebol;Europa
+10.Ruud Gullit;01/09/1962;1979;Jogadores de Futebol;Europa
+11.Paolo Maldini;26/06/1968;1985;Jogadores de Futebol;Europa
+12.Franco Baresi;08/05/1960;1977;Jogadores de Futebol;Europa
+13.Roberto Baggio;18/02/1967;1982;Jogadores de Futebol;Europa
+14.Dino Zoff;28/02/1942;1961;Jogadores de Futebol;Europa
+15.Lev Yashin;22/10/1929;1950;Jogadores de Futebol;Europa
+16.Michael Laudrup;15/06/1964;1981;Jogadores de Futebol;Europa
+17.Thierry Henry;17/08/1977;1994;Jogadores de Futebol;Europa
+18.Xavi Hernández;25/01/1980;1998;Jogadores de Futebol;Europa
+19.Andrés Iniesta;11/05/1984;2002;Jogadores de Futebol;Europa
+20.Iker Casillas;20/05/1981;1999;Jogadores de Futebol;Europa
+21.Gianluigi Buffon;28/01/1978;1995;Jogadores de Futebol;Europa
+22.Andrea Pirlo;19/05/1979;1995;Jogadores de Futebol;Europa
+23.David Beckham;02/05/1975;1992;Jogadores de Futebol;Europa
+24.Bobby Moore;12/04/1941;1958;Jogadores de Futebol;Europa
+25.Eric Cantona;24/05/1966;1983;Jogadores de Futebol;Europa
+26.Luka Modrić;09/09/1985;2003;Jogadores de Futebol;Europa
+27.Zlatan Ibrahimović;03/10/1981;1999;Jogadores de Futebol;Europa
+28.Robert Lewandowski;21/08/1988;2005;Jogadores de Futebol;Europa
+29.Kylian Mbappé;20/12/1998;2015;Jogadores de Futebol;Europa
+
+1.Son Heung-min;08/07/1992;2015;Jogadores de Futebol;Ásia
+2.Park Ji-sung;25/02/1981;2002;Jogadores de Futebol;Ásia
+3.Cha Bum-kun;22/05/1953;1978;Jogadores de Futebol;Ásia
+4.Hidetoshi Nakata;22/01/1977;1998;Jogadores de Futebol;Ásia
+5.Keisuke Honda;13/06/1986;2008;Jogadores de Futebol;Ásia
+6.Shinji Kagawa;17/03/1989;2010;Jogadores de Futebol;Ásia
+7.Shunsuke Nakamura;24/06/1978;2000;Jogadores de Futebol;Ásia
+8.Ali Daei;21/03/1969;1993;Jogadores de Futebol;Ásia
+9.Karim Bagheri;20/02/1974;1993;Jogadores de Futebol;Ásia
+10.Sami Al-Jaber;11/12/1972;1992;Jogadores de Futebol;Ásia
+11.Majed Abdullah;01/11/1959;1978;Jogadores de Futebol;Ásia
+12.Saeed Al-Owairan;19/08/1967;1994;Jogadores de Futebol;Ásia
+13.Kazuyoshi Miura;26/02/1967;1990;Jogadores de Futebol;Ásia
+14.Hong Myung-bo;12/02/1969;1990;Jogadores de Futebol;Ásia
+15.Ahn Jung-hwan;27/01/1976;2002;Jogadores de Futebol;Ásia
+16.Lee Young-pyo;23/04/1977;2002;Jogadores de Futebol;Ásia
+17.Ki Sung-yueng;24/01/1989;2009;Jogadores de Futebol;Ásia
+18.Younis Mahmoud;03/02/1983;2007;Jogadores de Futebol;Ásia
+19.Fan Zhiyi;22/11/1969;1990;Jogadores de Futebol;Ásia
+20.Sun Jihai;30/09/1977;1998;Jogadores de Futebol;Ásia
+21.Zheng Zhi;20/08/1980;2000;Jogadores de Futebol;Ásia
+22.Hao Haidong;09/05/1970;1990;Jogadores de Futebol;Ásia
+23.Server Djeparov;03/10/1982;2008;Jogadores de Futebol;Ásia
+24.Ali Karimi;08/11/1978;1998;Jogadores de Futebol;Ásia
+25.Khodadad Azizi;22/06/1971;1993;Jogadores de Futebol;Ásia
+26.Ali Mabkhout;05/10/1990;2014;Jogadores de Futebol;Ásia
+27.Omar Abdulrahman;20/09/1991;2012;Jogadores de Futebol;Ásia
+28.Yasuhito Endo;28/01/1980;1998;Jogadores de Futebol;Ásia
+29.Makoto Hasebe;18/01/1984;2002;Jogadores de Futebol;Ásia
+
+
+
+
+1.George Weah;01/10/1966;1995;Jogadores de Futebol;África
+2.Eusébio;25/01/1942;1960;Jogadores de Futebol;África
+3.Samuel Eto'o;10/03/1981;1997;Jogadores de Futebol;África
+4.Didier Drogba;11/03/1978;1998;Jogadores de Futebol;África
+5.Yaya Touré;13/05/1983;2001;Jogadores de Futebol;África
+6.Mohamed Salah;15/06/1992;2010;Jogadores de Futebol;África
+7.Sadio Mané;10/04/1992;2011;Jogadores de Futebol;África
+8.Roger Milla;20/05/1952;1970;Jogadores de Futebol;África
+9.Abedi Pelé;05/11/1964;1982;Jogadores de Futebol;África
+10.Jay-Jay Okocha;14/08/1973;1990;Jogadores de Futebol;África
+11.Nwankwo Kanu;01/08/1976;1993;Jogadores de Futebol;África
+12.Michael Essien;03/12/1982;2000;Jogadores de Futebol;África
+13.Kolo Touré;19/03/1981;2000;Jogadores de Futebol;África
+14.Riyad Mahrez;21/02/1991;2009;Jogadores de Futebol;África
+15.Rabah Madjer;15/12/1958;1978;Jogadores de Futebol;África
+16.Lakhdar Belloumi;29/12/1958;1978;Jogadores de Futebol;África
+17.Hossam Hassan;10/08/1966;1984;Jogadores de Futebol;África
+18.Mahmoud El Khatib;30/10/1954;1973;Jogadores de Futebol;África
+19.Mohamed Aboutrika;07/11/1978;1998;Jogadores de Futebol;África
+20.Essam El-Hadary;15/01/1973;1996;Jogadores de Futebol;África
+21.Thomas N'Kono;20/07/1956;1974;Jogadores de Futebol;África
+22.Rigobert Song;01/07/1976;1993;Jogadores de Futebol;África
+23.Salif Keita;06/12/1946;1964;Jogadores de Futebol;África
+24.Kalusha Bwalya;16/08/1963;1982;Jogadores de Futebol;África
+25.Benni McCarthy;12/11/1977;1997;Jogadores de Futebol;África
+26.Mustapha Hadji;16/11/1971;1990;Jogadores de Futebol;África
+27.Achraf Hakimi;04/11/1998;2016;Jogadores de Futebol;África
+28.Emmanuel Adebayor;26/02/1984;2001;Jogadores de Futebol;África
+29.Pierre-Emerick Aubameyang;18/06/1989;2007;Jogadores de Futebol;África
+
+1.Tim Cahill;06/12/1979;2004;Jogadores de Futebol;Oceania
+2.Harry Kewell;22/09/1978;1995;Jogadores de Futebol;Oceania
+3.Mark Viduka;09/10/1975;1993;Jogadores de Futebol;Oceania
+4.Mark Schwarzer;06/10/1972;1992;Jogadores de Futebol;Oceania
+5.Mile Jedinak;03/08/1984;2006;Jogadores de Futebol;Oceania
+6.Mark Bresciano;11/02/1980;1999;Jogadores de Futebol;Oceania
+7.Lucas Neill;09/03/1978;1995;Jogadores de Futebol;Oceania
+8.Brett Emerton;22/02/1979;1998;Jogadores de Futebol;Oceania
+9.Craig Johnston;25/06/1960;1977;Jogadores de Futebol;Oceania
+10.Ned Zelic;23/07/1971;1990;Jogadores de Futebol;Oceania
+11.Paul Okon;05/04/1972;1991;Jogadores de Futebol;Oceania
+12.John Aloisi;05/02/1976;1993;Jogadores de Futebol;Oceania
+13.Tony Vidmar;04/07/1970;1989;Jogadores de Futebol;Oceania
+14.Scott Chipperfield;30/12/1975;1994;Jogadores de Futebol;Oceania
+15.Mat Ryan;08/04/1992;2010;Jogadores de Futebol;Oceania
+16.Aaron Mooy;15/09/1990;2012;Jogadores de Futebol;Oceania
+17.Ryan Nelsen;18/10/1977;1999;Jogadores de Futebol;Oceania
+18.Wynton Rufer;29/12/1962;1981;Jogadores de Futebol;Oceania
+19.Chris Wood;07/12/1991;2009;Jogadores de Futebol;Oceania
+20.Winston Reid;03/07/1988;2007;Jogadores de Futebol;Oceania
+21.Ivan Vicelich;03/09/1976;1994;Jogadores de Futebol;Oceania
+22.Simon Elliott;10/06/1974;1994;Jogadores de Futebol;Oceania
+23.Danny Hay;15/11/1974;1993;Jogadores de Futebol;Oceania
+24.Steve Sumner;02/04/1955;1973;Jogadores de Futebol;Oceania
+25.Ricki Herbert;10/04/1961;1980;Jogadores de Futebol;Oceania
+26.Kevin Muscat;07/08/1973;1992;Jogadores de Futebol;Oceania
+27.Mathew Leckie;04/02/1991;2010;Jogadores de Futebol;Oceania
+28.Jackson Irvine;07/03/1993;2011;Jogadores de Futebol;Oceania
+29.Liberato Cacace;27/09/2000;2020;Jogadores de Futebol;Oceania
+
+
+
+
+1.Giba;23/12/1976;1995;Jogadores de Vôlei;América
+2.Karch Kiraly;03/11/1960;1984;Jogadores de Vôlei;América
+3.Bruno Rezende;02/07/1986;2007;Jogadores de Vôlei;América
+4.Sérgio Dutra Santos;15/10/1975;2001;Jogadores de Vôlei;América
+5.Sheilla Castro;01/07/1983;2005;Jogadores de Vôlei;América
+6.Jaqueline Carvalho;31/12/1983;2005;Jogadores de Vôlei;América
+7.Fabiana Claudino;24/01/1985;2004;Jogadores de Vôlei;América
+8.Fofão;10/03/1970;1992;Jogadores de Vôlei;América
+9.Mireya Luis;25/08/1967;1983;Jogadores de Vôlei;América
+10.Regla Torres;12/02/1975;1992;Jogadores de Vôlei;América
+11.Yumilka Ruiz;08/05/1978;1996;Jogadores de Vôlei;América
+12.Misty May-Treanor;30/07/1977;2000;Jogadores de Vôlei;América
+13.Kerri Walsh Jennings;15/08/1978;2000;Jogadores de Vôlei;América
+14.Emanuel Rego;15/04/1973;1996;Jogadores de Vôlei;América
+15.Ricardo Santos;06/01/1975;2000;Jogadores de Vôlei;América
+16.Dante Amaral;30/09/1980;2001;Jogadores de Vôlei;América
+17.Gustavo Endres;23/08/1975;1997;Jogadores de Vôlei;América
+18.Wallace de Souza;26/06/1987;2011;Jogadores de Vôlei;América
+19.Lucarelli;18/03/1992;2012;Jogadores de Vôlei;América
+20.Gabriela Guimarães;19/05/1994;2013;Jogadores de Vôlei;América
+21.Fernanda Garay;10/05/1986;2011;Jogadores de Vôlei;América
+22.Thaísa Daher;15/05/1987;2008;Jogadores de Vôlei;América
+23.Natália Pereira;04/04/1989;2009;Jogadores de Vôlei;América
+24.Ana Moser;14/08/1968;1988;Jogadores de Vôlei;América
+25.Virna Dias;31/08/1971;1991;Jogadores de Vôlei;América
+26.Maurício Lima;27/01/1968;1988;Jogadores de Vôlei;América
+27.Giovane Gávio;07/09/1970;1990;Jogadores de Vôlei;América
+28.Marcelo Negrão;10/10/1972;1991;Jogadores de Vôlei;América
+29.Tande;20/03/1970;1991;Jogadores de Vôlei;América
+
+
+
+
+1.Lorenzo Bernardi;11/08/1968;1990;Jogadores de Vôlei;Europa
+2.Andrea Giani;22/04/1970;1990;Jogadores de Vôlei;Europa
+3.Andrea Zorzi;29/07/1965;1987;Jogadores de Vôlei;Europa
+4.Andrea Lucchetta;25/11/1962;1984;Jogadores de Vôlei;Europa
+5.Samuele Papi;20/05/1973;1994;Jogadores de Vôlei;Europa
+6.Ivan Zaytsev;02/10/1988;2008;Jogadores de Vôlei;Europa
+7.Osmany Juantorena;12/08/1985;2003;Jogadores de Vôlei;Europa
+8.Simone Giannelli;09/08/1996;2015;Jogadores de Vôlei;Europa
+9.Paola Egonu;18/12/1998;2016;Jogadores de Vôlei;Europa
+10.Francesca Piccinini;10/01/1979;1995;Jogadores de Vôlei;Europa
+11.Earvin N'Gapeth;12/02/1991;2010;Jogadores de Vôlei;Europa
+12.Jenia Grebennikov;13/08/1990;2011;Jogadores de Vôlei;Europa
+13.Wilfredo León;31/07/1993;2008;Jogadores de Vôlei;Europa
+14.Bartosz Kurek;29/08/1988;2007;Jogadores de Vôlei;Europa
+15.Michał Kubiak;23/02/1988;2011;Jogadores de Vôlei;Europa
+16.Paweł Zatorski;21/06/1990;2009;Jogadores de Vôlei;Europa
+17.Sergey Tetyukhin;23/09/1975;1996;Jogadores de Vôlei;Europa
+18.Maxim Mikhaylov;19/03/1988;2008;Jogadores de Vôlei;Europa
+19.Dmitriy Muserskiy;29/10/1988;2010;Jogadores de Vôlei;Europa
+20.Ekaterina Gamova;17/10/1980;1999;Jogadores de Vôlei;Europa
+21.Lyubov Sokolova;04/12/1977;1996;Jogadores de Vôlei;Europa
+22.Tijana Bošković;08/03/1997;2014;Jogadores de Vôlei;Europa
+23.Maja Ognjenović;06/08/1984;2005;Jogadores de Vôlei;Europa
+24.Ivan Miljković;13/09/1979;1998;Jogadores de Vôlei;Europa
+25.Nikola Grbić;06/09/1973;1995;Jogadores de Vôlei;Europa
+26.Vladimir Grbić;14/12/1970;1991;Jogadores de Vôlei;Europa
+27.Aleksandar Atanasijević;04/09/1991;2011;Jogadores de Vôlei;Europa
+28.Neslihan Demir;09/12/1983;1999;Jogadores de Vôlei;Europa
+29.Eda Erdem;22/06/1987;2005;Jogadores de Vôlei;Europa
+
+
+
+
+1.Lang Ping;10/12/1960;1981;Jogadores de Vôlei;Ásia
+2.Zhu Ting;29/11/1994;2013;Jogadores de Vôlei;Ásia
+3.Hui Ruoqi;04/03/1991;2007;Jogadores de Vôlei;Ásia
+4.Feng Kun;28/12/1978;1997;Jogadores de Vôlei;Ásia
+5.Zhao Ruirui;08/10/1981;1999;Jogadores de Vôlei;Ásia
+6.Yuan Xinyue;21/12/1996;2014;Jogadores de Vôlei;Ásia
+7.Zhang Changning;06/11/1995;2014;Jogadores de Vôlei;Ásia
+8.Ding Xia;13/01/1990;2014;Jogadores de Vôlei;Ásia
+9.Li Yingying;19/02/2000;2018;Jogadores de Vôlei;Ásia
+10.Sun Yue;15/03/1973;1991;Jogadores de Vôlei;Ásia
+11.Kim Yeon-koung;26/02/1988;2005;Jogadores de Vôlei;Ásia
+12.Kim Hee-jin;29/04/1991;2011;Jogadores de Vôlei;Ásia
+13.Yang Hyo-jin;14/12/1989;2008;Jogadores de Vôlei;Ásia
+14.Moon Sung-min;14/09/1986;2006;Jogadores de Vôlei;Ásia
+15.Saori Kimura;19/08/1986;2003;Jogadores de Vôlei;Ásia
+16.Yoshie Takeshita;18/03/1978;1997;Jogadores de Vôlei;Ásia
+17.Megumi Kurihara;31/07/1984;2001;Jogadores de Vôlei;Ásia
+18.Erika Araki;03/08/1984;2003;Jogadores de Vôlei;Ásia
+19.Yuki Ishikawa;11/12/1995;2014;Jogadores de Vôlei;Ásia
+20.Yuji Nishida;30/01/2000;2018;Jogadores de Vôlei;Ásia
+21.Ran Takahashi;02/09/2001;2020;Jogadores de Vôlei;Ásia
+22.Kunihiro Shimizu;11/08/1986;2007;Jogadores de Vôlei;Ásia
+23.Masahiro Yanagida;06/07/1992;2013;Jogadores de Vôlei;Ásia
+24.Sarina Koga;21/05/1996;2015;Jogadores de Vôlei;Ásia
+25.Mayu Ishikawa;14/05/2000;2019;Jogadores de Vôlei;Ásia
+26.Saeid Marouf;20/10/1985;2005;Jogadores de Vôlei;Ásia
+27.Mohammad Mousavi;22/08/1987;2007;Jogadores de Vôlei;Ásia
+28.Amir Ghafour;06/06/1991;2011;Jogadores de Vôlei;Ásia
+29.Milad Ebadipour;17/10/1993;2014;Jogadores de Vôlei;Ásia
+
+
+
+
+1.Abdalla Bekhit;10/10/1983;2005;Jogadores de Vôlei;África
+2.Ahmed Salah;19/08/1984;2003;Jogadores de Vôlei;África
+3.Reda Haikal;07/11/1990;2012;Jogadores de Vôlei;África
+4.Hossam Abdalla;16/02/1988;2009;Jogadores de Vôlei;África
+5.Mohamed Masoud;01/05/1994;2015;Jogadores de Vôlei;África
+6.Ashraf Abouelhassan;17/05/1975;1997;Jogadores de Vôlei;África
+7.Saleh Fathy;13/06/1974;1996;Jogadores de Vôlei;África
+8.Hamdy Awad;14/04/1972;1992;Jogadores de Vôlei;África
+9.Sherif El-Shemerly;15/06/1965;1986;Jogadores de Vôlei;África
+10.Noureddine Hfaiedh;27/08/1973;1994;Jogadores de Vôlei;África
+11.Hosni Karamosly;01/06/1980;2002;Jogadores de Vôlei;África
+12.Marouen Garci;21/03/1988;2008;Jogadores de Vôlei;África
+13.Hamza Nagga;29/05/1990;2011;Jogadores de Vôlei;África
+14.Elyes Karamosli;22/08/1989;2010;Jogadores de Vôlei;África
+15.Ismail Moalla;30/01/1990;2011;Jogadores de Vôlei;África
+16.Bilel Ben Hassine;22/06/1983;2004;Jogadores de Vôlei;África
+17.Chaker Ghezal;14/01/1977;1998;Jogadores de Vôlei;África
+18.Ghazi Guidara;18/05/1974;1995;Jogadores de Vôlei;África
+19.Mohamed Hachdadi;02/02/1991;2013;Jogadores de Vôlei;África
+20.Zouheir El Graoui;01/07/1994;2015;Jogadores de Vôlei;África
+21.Toufik Mahdjoubi;21/11/1986;2007;Jogadores de Vôlei;África
+22.Lyes Ould Ammar;19/02/1993;2014;Jogadores de Vôlei;África
+23.Ilyas Achouri;10/02/1987;2008;Jogadores de Vôlei;África
+24.Amir Kerboua;16/07/1992;2013;Jogadores de Vôlei;África
+25.Jane Wacu;24/03/1985;2006;Jogadores de Vôlei;África
+26.Mercy Moim;01/01/1989;2007;Jogadores de Vôlei;África
+27.Brackcides Khadambi;14/05/1984;2005;Jogadores de Vôlei;África
+28.Edith Wisah;20/07/1994;2014;Jogadores de Vôlei;África
+29.Sharon Chepchumba;26/10/1998;2017;Jogadores de Vôlei;África
+
+
+
+
+1.Natalie Cook;19/05/1975;2000;Jogadores de Vôlei;Oceania
+2.Kerri Pottharst;25/06/1965;1996;Jogadores de Vôlei;Oceania
+3.Julien Prosser;12/06/1972;1996;Jogadores de Vôlei;Oceania
+4.Lee Zahner;13/03/1974;1996;Jogadores de Vôlei;Oceania
+5.Mark Williams;10/04/1973;1997;Jogadores de Vôlei;Oceania
+6.Andrew Schacht;22/05/1973;2000;Jogadores de Vôlei;Oceania
+7.Joshua Slack;16/12/1976;2002;Jogadores de Vôlei;Oceania
+8.Chris McHugh;31/08/1989;2009;Jogadores de Vôlei;Oceania
+9.Damien Schumann;04/12/1987;2010;Jogadores de Vôlei;Oceania
+10.Cole Durant;25/02/1991;2013;Jogadores de Vôlei;Oceania
+11.Taliqua Clancy;25/06/1992;2012;Jogadores de Vôlei;Oceania
+12.Mariafe Artacho del Solar;24/10/1993;2014;Jogadores de Vôlei;Oceania
+13.Louise Bawden;07/08/1981;2000;Jogadores de Vôlei;Oceania
+14.Becchara Palmer;18/06/1988;2008;Jogadores de Vôlei;Oceania
+15.Tamsin Barnett;10/03/1980;2000;Jogadores de Vôlei;Oceania
+16.Angela Clarke;02/11/1975;1996;Jogadores de Vôlei;Oceania
+17.Thomas Edgar;21/06/1989;2008;Jogadores de Vôlei;Oceania
+18.Paul Carroll;16/05/1986;2007;Jogadores de Vôlei;Oceania
+19.Igor Yudin;17/06/1987;2006;Jogadores de Vôlei;Oceania
+20.Nathan Roberts;17/02/1986;2005;Jogadores de Vôlei;Oceania
+21.Aidan Zingel;19/11/1990;2009;Jogadores de Vôlei;Oceania
+22.Travis Passier;26/04/1989;2008;Jogadores de Vôlei;Oceania
+23.Adam White;08/11/1989;2009;Jogadores de Vôlei;Oceania
+24.Luke Perry;20/11/1995;2013;Jogadores de Vôlei;Oceania
+25.Max Staples;27/07/1994;2013;Jogadores de Vôlei;Oceania
+26.Lincoln Williams;06/10/1993;2012;Jogadores de Vôlei;Oceania
+27.Samuel Walker;19/02/1995;2014;Jogadores de Vôlei;Oceania
+28.Nehemiah Mote;21/06/1993;2013;Jogadores de Vôlei;Oceania
+29.Trent O'Dea;11/05/1994;2013;Jogadores de Vôlei;Oceania
+30.Rachel Rourke;01/10/1988;2007;Jogadores de Vôlei;Oceania
+
+
+
+
+1.Simone Biles;14/03/1997;2013;Ginastas;América
+2.Rebeca Andrade;08/05/1999;2016;Ginastas;América
+3.Daiane dos Santos;10/02/1983;2003;Ginastas;América
+4.Arthur Zanetti;16/04/1990;2011;Ginastas;América
+5.Diego Hypólito;19/06/1986;2005;Ginastas;América
+6.Daniele Hypólito;08/09/1984;2001;Ginastas;América
+7.Jade Barbosa;01/07/1991;2007;Ginastas;América
+8.Flávia Saraiva;30/09/1999;2014;Ginastas;América
+9.Arthur Nory;18/09/1993;2015;Ginastas;América
+10.Caio Souza;12/09/1993;2015;Ginastas;América
+11.Aly Raisman;25/05/1994;2010;Ginastas;América
+12.Gabby Douglas;31/12/1995;2011;Ginastas;América
+13.Sunisa Lee;09/03/2003;2019;Ginastas;América
+14.Shannon Miller;10/03/1977;1991;Ginastas;América
+15.Dominique Dawes;20/11/1976;1992;Ginastas;América
+16.Kerri Strug;19/11/1977;1992;Ginastas;América
+17.Mary Lou Retton;24/01/1968;1984;Ginastas;América
+18.Nastia Liukin;30/10/1989;2005;Ginastas;América
+19.Shawn Johnson;19/01/1992;2007;Ginastas;América
+20.Carly Patterson;04/02/1988;2003;Ginastas;América
+21.Paul Hamm;24/09/1982;2000;Ginastas;América
+22.Morgan Hamm;24/09/1982;2000;Ginastas;América
+23.Jonathan Horton;31/12/1985;2006;Ginastas;América
+24.Danell Leyva;30/10/1991;2009;Ginastas;América
+25.Sam Mikulak;13/10/1992;2012;Ginastas;América
+26.Bart Conner;28/03/1958;1976;Ginastas;América
+27.Kurt Thomas;29/03/1956;1976;Ginastas;América
+28.McKayla Maroney;09/12/1995;2011;Ginastas;América
+29.Laurie Hernandez;09/06/2000;2016;Ginastas;América
+
+
+
+
+1.Nadia Comăneci;12/11/1961;1976;Ginastas;Europa
+2.Larisa Latynina;27/12/1934;1954;Ginastas;Europa
+3.Vera Čáslavská;03/05/1942;1959;Ginastas;Europa
+4.Olga Korbut;16/05/1955;1972;Ginastas;Europa
+5.Svetlana Khorkina;19/01/1979;1994;Ginastas;Europa
+6.Aliya Mustafina;30/09/1994;2010;Ginastas;Europa
+7.Angelina Melnikova;18/07/2000;2016;Ginastas;Europa
+8.Alexei Nemov;28/05/1976;1994;Ginastas;Europa
+9.Nikolai Andrianov;14/10/1952;1971;Ginastas;Europa
+10.Boris Shakhlin;27/01/1932;1954;Ginastas;Europa
+11.Viktor Chukarin;09/11/1921;1952;Ginastas;Europa
+12.Alexander Dityatin;07/08/1957;1976;Ginastas;Europa
+13.Vitaly Scherbo;13/01/1972;1990;Ginastas;Europa
+14.Nikita Nagornyy;12/02/1997;2015;Ginastas;Europa
+15.Artur Dalaloyan;26/04/1996;2017;Ginastas;Europa
+16.Cătălina Ponor;20/08/1987;2003;Ginastas;Europa
+17.Sandra Izbașa;18/06/1990;2006;Ginastas;Europa
+18.Simona Amânar;07/10/1979;1994;Ginastas;Europa
+19.Daniela Silivaș;09/05/1972;1985;Ginastas;Europa
+20.Ecaterina Szabo;22/01/1968;1983;Ginastas;Europa
+21.Gina Gogean;09/09/1977;1992;Ginastas;Europa
+22.Lavinia Miloșovici;21/10/1976;1991;Ginastas;Europa
+23.Max Whitlock;13/01/1993;2012;Ginastas;Europa
+24.Beth Tweddle;01/04/1985;2002;Ginastas;Europa
+25.Louis Smith;22/04/1989;2008;Ginastas;Europa
+26.Epke Zonderland;16/04/1986;2009;Ginastas;Europa
+27.Sanne Wevers;17/09/1991;2010;Ginastas;Europa
+28.Fabian Hambüchen;25/10/1987;2004;Ginastas;Europa
+29.Marcel Nguyen;08/09/1987;2007;Ginastas;Europa
+
+
+
+
+1.Kohei Uchimura;03/01/1989;2008;Ginastas;Ásia
+2.Sawao Kato;11/10/1946;1968;Ginastas;Ásia
+3.Mitsuo Tsukahara;22/12/1947;1968;Ginastas;Ásia
+4.Akinori Nakayama;01/03/1943;1966;Ginastas;Ásia
+5.Takashi Ono;26/07/1931;1952;Ginastas;Ásia
+6.Yukio Endo;18/01/1937;1960;Ginastas;Ásia
+7.Shuji Tsurumi;29/01/1938;1960;Ginastas;Ásia
+8.Kenzo Shirai;24/08/1996;2013;Ginastas;Ásia
+9.Daiki Hashimoto;07/08/2001;2019;Ginastas;Ásia
+10.Kazuma Kaya;19/11/1996;2015;Ginastas;Ásia
+11.Mai Murakami;05/08/1996;2013;Ginastas;Ásia
+12.Asuka Teramoto;19/11/1995;2011;Ginastas;Ásia
+13.Li Ning;08/09/1963;1982;Ginastas;Ásia
+14.Zou Kai;25/02/1988;2006;Ginastas;Ásia
+15.Yang Wei;08/02/1980;1999;Ginastas;Ásia
+16.Li Xiaopeng;27/07/1981;1997;Ginastas;Ásia
+17.Chen Yibing;19/12/1984;2006;Ginastas;Ásia
+18.Xiao Qin;12/01/1985;2001;Ginastas;Ásia
+19.Teng Haibin;02/01/1985;2003;Ginastas;Ásia
+20.Zou Jingyuan;03/01/1998;2017;Ginastas;Ásia
+21.Xiao Ruoteng;30/01/1996;2015;Ginastas;Ásia
+22.Liu Yang;10/09/1994;2013;Ginastas;Ásia
+23.Liu Xuan;12/08/1979;1996;Ginastas;Ásia
+24.Cheng Fei;29/05/1988;2005;Ginastas;Ásia
+25.He Kexin;01/01/1992;2008;Ginastas;Ásia
+26.Deng Linlin;21/04/1992;2008;Ginastas;Ásia
+27.Guan Chenchen;25/09/2004;2020;Ginastas;Ásia
+28.Yang Hak-seon;06/12/1992;2010;Ginastas;Ásia
+29.Yeo Seo-jeong;20/02/2002;2018;Ginastas;Ásia
+
+
+
+
+1.Kaylia Nemour;30/12/2006;2023;Ginastas;África
+2.Mohamed Bourguieg;27/01/1993;2013;Ginastas;África
+3.Hillal Metidji;14/04/1997;2016;Ginastas;África
+4.Farah Ann Abdul Hadi;03/05/1994;2014;Ginastas;África
+5.Ali Zahran;22/04/1989;2010;Ginastas;África
+6.Omar Mohamed;10/02/1999;2018;Ginastas;África
+7.Nancy Taman;15/11/1994;2013;Ginastas;África
+8.Mandy Mohamed;23/02/2000;2018;Ginastas;África
+9.Zeina Ibrahim;20/06/2003;2019;Ginastas;África
+10.Jana Mahmoud;17/08/2004;2021;Ginastas;África
+11.Sherine El-Zeiny;23/02/1991;2008;Ginastas;África
+12.Caitlin Rooskrantz;05/11/2001;2018;Ginastas;África
+13.Naveen Daries;29/10/2001;2018;Ginastas;África
+14.Kirsten Beckett;05/03/1996;2013;Ginastas;África
+15.Claudia Cummins;12/06/1995;2012;Ginastas;África
+16.Bianca Mann;21/04/1997;2014;Ginastas;África
+17.Zandre Labuschagne;10/07/1992;2010;Ginastas;África
+18.Siphamandla Ngcobo;14/09/1994;2013;Ginastas;África
+19.Tiaan Grobler;08/02/1995;2014;Ginastas;África
+20.Luke Roberts;18/05/1998;2016;Ginastas;África
+21.Chaimaa Zemzami;11/03/1999;2017;Ginastas;África
+22.Hamza Hossaini;04/08/1997;2016;Ginastas;África
+23.Abderrazak Nasser;19/09/1995;2014;Ginastas;África
+24.Noureddine Metidji;02/06/1992;2011;Ginastas;África
+25.Ahmed El-Maraghy;15/01/1996;2015;Ginastas;África
+26.Habiba Marzouk;14/05/2002;2019;Ginastas;África
+27.Aliaa Saleh;04/08/2004;2021;Ginastas;África
+28.Mariam Selim;22/11/2001;2018;Ginastas;África
+29.Salma Said;01/04/1991;2008;Ginastas;África
+
+
+
+
+1.Lauren Mitchell;23/07/1991;2009;Ginastas;Oceania
+2.Philippe Rizzo;09/02/1981;2000;Ginastas;Oceania
+3.Monette Russo;04/08/1988;2005;Ginastas;Oceania
+4.Allana Slater;03/04/1984;2000;Ginastas;Oceania
+5.Lisa Skinner;17/02/1981;1996;Ginastas;Oceania
+6.Brennon Dowrick;27/06/1971;1990;Ginastas;Oceania
+7.Joshua Jefferis;29/08/1985;2004;Ginastas;Oceania
+8.Prashanth Sellathurai;01/10/1986;2006;Ginastas;Oceania
+9.Samuel Offord;17/09/1986;2006;Ginastas;Oceania
+10.Thomas Pichler;22/03/1988;2007;Ginastas;Oceania
+11.Mitchell Morgans;19/05/1991;2010;Ginastas;Oceania
+12.Michael Mercieca;26/02/1994;2013;Ginastas;Oceania
+13.Tyson Bull;21/05/1993;2014;Ginastas;Oceania
+14.Heath Thorpe;16/09/2000;2019;Ginastas;Oceania
+15.Clay Mason Stephens;05/03/1997;2016;Ginastas;Oceania
+16.Jesse Moore;13/02/2003;2021;Ginastas;Oceania
+17.Georgia Godwin;28/10/1997;2015;Ginastas;Oceania
+18.Emily Little;29/03/1994;2010;Ginastas;Oceania
+19.Larrissa Miller;12/07/1992;2009;Ginastas;Oceania
+20.Ashleigh Brennan;18/01/1991;2008;Ginastas;Oceania
+21.Georgia-Rose Brown;22/01/1995;2011;Ginastas;Oceania
+22.Emma Nedov;11/03/1996;2012;Ginastas;Oceania
+23.Rianna Mizzen;16/05/1998;2015;Ginastas;Oceania
+24.Alexandra Eade;14/04/1998;2015;Ginastas;Oceania
+25.Kiara Munteanu;29/10/1997;2014;Ginastas;Oceania
+26.Shona Morgan;19/06/1990;2006;Ginastas;Oceania
+27.Olivia Vivian;13/07/1989;2007;Ginastas;Oceania
+28.Daria Joura;02/05/1990;2006;Ginastas;Oceania
+29.Hollie Dykes;11/09/1990;2006;Ginastas;Oceania
+
+
+
+
+1.Kylie Jenner;10/08/1997;2015;Influencers;América
+2.Kim Kardashian;21/10/1980;2007;Influencers;América
+3.MrBeast;07/05/1998;2017;Influencers;América
+4.Charli D'Amelio;01/05/2004;2019;Influencers;América
+5.Dixie D'Amelio;12/08/2001;2019;Influencers;América
+6.Addison Rae;06/10/2000;2019;Influencers;América
+7.Logan Paul;01/04/1995;2014;Influencers;América
+8.Jake Paul;17/01/1997;2014;Influencers;América
+9.Emma Chamberlain;22/05/2001;2017;Influencers;América
+10.James Charles;23/05/1999;2016;Influencers;América
+11.Jeffree Star;15/11/1985;2006;Influencers;América
+12.Markiplier;28/06/1989;2012;Influencers;América
+13.Ninja;05/06/1991;2017;Influencers;América
+14.Pokimane;14/05/1996;2017;Influencers;América
+15.Valkyrae;08/01/1992;2018;Influencers;América
+16.Bretman Rock;31/07/1998;2016;Influencers;América
+17.Bella Poarch;09/02/1997;2020;Influencers;América
+18.Zach King;04/02/1990;2013;Influencers;América
+19.Marques Brownlee;03/12/1993;2009;Influencers;América
+20.Casey Neistat;25/03/1981;2010;Influencers;América
+21.Whindersson Nunes;05/01/1995;2013;Influencers;América
+22.Felipe Neto;21/01/1988;2010;Influencers;América
+23.Virginia Fonseca;06/04/1999;2018;Influencers;América
+24.Carlinhos Maia;12/06/1991;2017;Influencers;América
+25.Casimiro Miguel;20/10/1993;2020;Influencers;América
+26.Camila Coelho;27/02/1988;2010;Influencers;América
+27.Bianca Andrade;15/10/1994;2011;Influencers;América
+28.Gkay;03/12/1992;2017;Influencers;América
+29.El Rubius;13/02/1990;2011;Influencers;América
+
+
+
+
+1.Chiara Ferragni;07/05/1987;2009;Influencers;Europa
+2.PewDiePie;24/10/1989;2010;Influencers;Europa
+3.KSI;19/06/1993;2011;Influencers;Europa
+4.Zoella;28/03/1990;2009;Influencers;Europa
+5.Dan Howell;11/06/1991;2009;Influencers;Europa
+6.Phil Lester;30/01/1987;2006;Influencers;Europa
+7.TommyInnit;09/04/2004;2020;Influencers;Europa
+8.GeorgeNotFound;01/11/1996;2019;Influencers;Europa
+9.Sidemen;09/09/1992;2013;Influencers;Europa
+10.Jacksepticeye;07/02/1990;2012;Influencers;Europa
+11.NikkieTutorials;02/03/1994;2008;Influencers;Europa
+12.Pamela Reif;09/07/1996;2012;Influencers;Europa
+13.Bianca Heinicke;06/02/1993;2012;Influencers;Europa
+14.Julien Bam;23/11/1988;2012;Influencers;Europa
+15.Rezo;14/08/1992;2015;Influencers;Europa
+16.Cyprien Iov;12/05/1989;2007;Influencers;Europa
+17.Norman Thavaud;14/04/1987;2008;Influencers;Europa
+18.Squeezie;27/01/1996;2011;Influencers;Europa
+19.Léna Situations;19/11/1997;2017;Influencers;Europa
+20.Caroline Receveur;10/11/1987;2008;Influencers;Europa
+21.Ibai Llanos;26/03/1995;2016;Influencers;Europa
+22.AuronPlay;05/11/1988;2012;Influencers;Europa
+23.TheGrefg;24/04/1997;2012;Influencers;Europa
+24.Vegetta777;12/04/1989;2012;Influencers;Europa
+25.Dulceida;23/10/1989;2009;Influencers;Europa
+26.María Pombo;17/10/1994;2014;Influencers;Europa
+27.Gianluca Vacchi;05/08/1967;2016;Influencers;Europa
+28.Mariano Di Vaio;09/05/1989;2012;Influencers;Europa
+29.Favij;07/04/1995;2012;Influencers;Europa
+
+
+
+
+1.Park Hye-min;22/01/1990;2015;Influencers;Ásia
+2.Li Ziqi;06/07/1990;2016;Influencers;Ásia
+3.Papi Jiang;17/02/1987;2015;Influencers;Ásia
+4.Austin Li;07/06/1992;2018;Influencers;Ásia
+5.Viya;07/09/1985;2016;Influencers;Ásia
+6.Zhang Dayi;18/11/1987;2014;Influencers;Ásia
+7.He Tongxue;05/10/1999;2019;Influencers;Ásia
+8.Hikakin;21/04/1989;2010;Influencers;Ásia
+9.Hajime Syacho;14/02/1993;2012;Influencers;Ásia
+10.Naomi Watanabe;23/10/1987;2008;Influencers;Ásia
+11.Rola;30/03/1990;2007;Influencers;Ásia
+12.Kemio;16/10/1995;2013;Influencers;Ásia
+13.Yuka Kinoshita;04/02/1985;2014;Influencers;Ásia
+14.Marie Kondo;09/10/1984;2011;Influencers;Ásia
+15.Risabae;13/09/1988;2015;Influencers;Ásia
+16.Tzuyang;25/04/1997;2018;Influencers;Ásia
+17.Banzz;09/05/1990;2013;Influencers;Ásia
+18.JFla;10/06/1987;2011;Influencers;Ásia
+19.CarryMinati;12/06/1999;2014;Influencers;Ásia
+20.Bhuvan Bam;22/01/1994;2015;Influencers;Ásia
+21.Ashish Chanchlani;07/12/1993;2014;Influencers;Ásia
+22.Prajakta Koli;27/06/1993;2015;Influencers;Ásia
+23.Komal Pandey;18/06/1994;2017;Influencers;Ásia
+24.Kusha Kapila;19/09/1989;2017;Influencers;Ásia
+25.Ranveer Allahbadia;02/06/1993;2015;Influencers;Ásia
+26.Gaurav Taneja;09/07/1986;2016;Influencers;Ásia
+27.Ria Ricis;01/07/1995;2016;Influencers;Ásia
+28.Atta Halilintar;20/11/1994;2014;Influencers;Ásia
+29.Raffi Ahmad;17/02/1987;2001;Influencers;Ásia
+
+
+
+
+1.Khaby Lame;09/03/2000;2020;Influencers;África
+2.Elsa Majimbo;29/06/2001;2020;Influencers;África
+3.Mark Angel;27/05/1991;2013;Influencers;África
+4.Emmanuella Samuel;22/07/2010;2015;Influencers;África
+5.Broda Shaggi;06/07/1993;2017;Influencers;África
+6.Mr Macaroni;03/05/1993;2019;Influencers;África
+7.Taaooma;28/02/1999;2016;Influencers;África
+8.Sabinus;30/01/1995;2019;Influencers;África
+9.Toke Makinwa;03/11/1984;2010;Influencers;África
+10.Dimma Umeh;26/05/1990;2012;Influencers;África
+11.Jackie Aina;04/08/1987;2009;Influencers;África
+12.Patricia Bright;26/01/1987;2010;Influencers;África
+13.Mihlali Ndamase;29/11/1996;2016;Influencers;África
+14.Bonang Matheba;25/06/1987;2007;Influencers;África
+15.Casper Lee;09/06/1994;2011;Influencers;África
+16.Lasizwe Dambuza;19/07/1998;2017;Influencers;África
+17.Wode Maya;08/03/1990;2017;Influencers;África
+18.Kwadwo Sheldon;14/04/1992;2018;Influencers;África
+19.Shady Srour;21/04/1995;2013;Influencers;África
+20.Ahmed Hassan;14/12/1991;2015;Influencers;África
+21.Zainab Mohamed;10/08/1993;2016;Influencers;África
+22.Noor Stars;21/06/1997;2014;Influencers;África
+23.Narins Beauty;17/04/2000;2015;Influencers;África
+24.Sherin Amara;12/09/1999;2017;Influencers;África
+25.Mo Vlogs;08/03/1995;2013;Influencers;África
+26.Lana Rose;21/09/1989;2014;Influencers;África
+27.Azziad Nasenya;16/06/2000;2020;Influencers;África
+28.Kabi WaJesus;11/05/1991;2017;Influencers;África
+29.Milly WaJesus;02/08/1993;2017;Influencers;África
+
+
+
+
+1.Kayla Itsines;21/05/1991;2014;Influencers;Oceania
+2.Tammy Hembrow;22/04/1994;2014;Influencers;Oceania
+3.Chloe Ting;09/04/1986;2016;Influencers;Oceania
+4.Sarah's Day;27/08/1992;2013;Influencers;Oceania
+5.LazarBeam;14/12/1994;2015;Influencers;Oceania
+6.Lachlan;25/08/1995;2013;Influencers;Oceania
+7.Muselk;13/12/1994;2013;Influencers;Oceania
+8.Loserfruit;22/02/1993;2013;Influencers;Oceania
+9.Crayator;06/03/1992;2015;Influencers;Oceania
+10.Fresh;18/05/2002;2018;Influencers;Oceania
+11.Liam Dowling;11/04/1996;2019;Influencers;Oceania
+12.Jackson O'Doherty;19/07/1994;2015;Influencers;Oceania
+13.Shammi;12/01/1993;2014;Influencers;Oceania
+14.Marty and Michael;15/06/1991;2014;Influencers;Oceania
+15.The Inspired Unemployed;04/09/1994;2019;Influencers;Oceania
+16.Bridey Drake;08/11/1997;2018;Influencers;Oceania
+17.Cartia Mallan;15/08/1998;2014;Influencers;Oceania
+18.Shani Grimmond;22/07/1997;2013;Influencers;Oceania
+19.Samantha Harvey;17/05/1993;2016;Influencers;Oceania
+20.Lauren Curtis;14/01/1993;2011;Influencers;Oceania
+21.Brittney Lee Saunders;19/09/1992;2012;Influencers;Oceania
+22.Lily Brown;03/02/1996;2015;Influencers;Oceania
+23.Steph Claire Smith;13/01/1994;2013;Influencers;Oceania
+24.Laura Henshaw;08/12/1992;2014;Influencers;Oceania
+25.Ashy Bines;14/11/1988;2012;Influencers;Oceania
+26.Emily Skye;06/01/1985;2011;Influencers;Oceania
+27.Simone Anderson;18/07/1991;2014;Influencers;Oceania
+28.Shannon Harris;24/03/1992;2010;Influencers;Oceania
+29.Jamie Curry;05/07/1996;2012;Influencers;Oceania
+
+
+
+
+1.Thomas Edison;11/02/1847;1879;Cientistas e Inventores;América
+2.Nikola Tesla;10/07/1856;1888;Cientistas e Inventores;América
+3.Alexander Graham Bell;03/03/1847;1876;Cientistas e Inventores;América
+4.Benjamin Franklin;17/01/1706;1752;Cientistas e Inventores;América
+5.Henry Ford;30/07/1863;1908;Cientistas e Inventores;América
+6.Orville Wright;19/08/1871;1903;Cientistas e Inventores;América
+7.Wilbur Wright;16/04/1867;1903;Cientistas e Inventores;América
+8.Robert Oppenheimer;22/04/1904;1945;Cientistas e Inventores;América
+9.Richard Feynman;11/05/1918;1948;Cientistas e Inventores;América
+10.John von Neumann;28/12/1903;1945;Cientistas e Inventores;América
+11.Claude Shannon;30/04/1916;1948;Cientistas e Inventores;América
+12.Grace Hopper;09/12/1906;1952;Cientistas e Inventores;América
+13.Bill Gates;28/10/1955;1975;Cientistas e Inventores;América
+14.Linus Pauling;28/02/1901;1931;Cientistas e Inventores;América
+15.Robert Goddard;05/10/1882;1926;Cientistas e Inventores;América
+16.George Washington Carver;12/07/1864;1896;Cientistas e Inventores;América
+17.Samuel Morse;27/04/1791;1837;Cientistas e Inventores;América
+18.Eli Whitney;08/12/1765;1793;Cientistas e Inventores;América
+19.Jonas Salk;28/10/1914;1955;Cientistas e Inventores;América
+20.Barbara McClintock;16/06/1902;1948;Cientistas e Inventores;América
+21.Edwin Hubble;20/11/1889;1924;Cientistas e Inventores;América
+22.Carl Sagan;09/11/1934;1973;Cientistas e Inventores;América
+23.Vint Cerf;23/06/1943;1974;Cientistas e Inventores;América
+24.Dennis Ritchie;09/09/1941;1972;Cientistas e Inventores;América
+25.Ken Thompson;04/02/1943;1969;Cientistas e Inventores;América
+26.Santos Dumont;20/07/1873;1901;Cientistas e Inventores;América
+27.César Lattes;11/07/1924;1947;Cientistas e Inventores;América
+28.Oswaldo Cruz;05/08/1872;1903;Cientistas e Inventores;América
+29.Carlos Chagas;09/07/1879;1909;Cientistas e Inventores;América
+
+
+
+
+1.Albert Einstein;14/03/1879;1905;Cientistas e Inventores;Europa
+2.Marie Curie;07/11/1867;1898;Cientistas e Inventores;Europa
+3.Isaac Newton;04/01/1643;1687;Cientistas e Inventores;Europa
+4.Galileo Galilei;15/02/1564;1609;Cientistas e Inventores;Europa
+5.Charles Darwin;12/02/1809;1859;Cientistas e Inventores;Europa
+6.Michael Faraday;22/09/1791;1831;Cientistas e Inventores;Europa
+7.James Clerk Maxwell;13/06/1831;1865;Cientistas e Inventores;Europa
+8.Louis Pasteur;27/12/1822;1862;Cientistas e Inventores;Europa
+9.Alan Turing;23/06/1912;1936;Cientistas e Inventores;Europa
+10.Tim Berners-Lee;08/06/1955;1989;Cientistas e Inventores;Europa
+11.Ada Lovelace;10/12/1815;1843;Cientistas e Inventores;Europa
+12.Charles Babbage;26/12/1791;1822;Cientistas e Inventores;Europa
+13.James Watt;19/01/1736;1769;Cientistas e Inventores;Europa
+14.Guglielmo Marconi;25/04/1874;1895;Cientistas e Inventores;Europa
+15.Alessandro Volta;18/02/1745;1800;Cientistas e Inventores;Europa
+16.André-Marie Ampère;20/01/1775;1820;Cientistas e Inventores;Europa
+17.Georg Ohm;16/03/1789;1827;Cientistas e Inventores;Europa
+18.Max Planck;23/04/1858;1900;Cientistas e Inventores;Europa
+19.Niels Bohr;07/10/1885;1913;Cientistas e Inventores;Europa
+20.Werner Heisenberg;05/12/1901;1925;Cientistas e Inventores;Europa
+21.Erwin Schrödinger;12/08/1887;1926;Cientistas e Inventores;Europa
+22.Dmitri Mendeleev;08/02/1834;1869;Cientistas e Inventores;Europa
+23.Alfred Nobel;21/10/1833;1867;Cientistas e Inventores;Europa
+24.Wilhelm Röntgen;27/03/1845;1895;Cientistas e Inventores;Europa
+25.Alexander Fleming;06/08/1881;1928;Cientistas e Inventores;Europa
+26.Rosalind Franklin;25/07/1920;1953;Cientistas e Inventores;Europa
+27.Francis Crick;08/06/1916;1953;Cientistas e Inventores;Europa
+28.Stephen Hawking;08/01/1942;1974;Cientistas e Inventores;Europa
+29.Linus Torvalds;28/12/1969;1991;Cientistas e Inventores;Europa
+
+
+1.C. V. Raman;07/11/1888;1928;Cientistas e Inventores;Ásia
+2.Satyendra Nath Bose;01/01/1894;1924;Cientistas e Inventores;Ásia
+3.Srinivasa Ramanujan;22/12/1887;1913;Cientistas e Inventores;Ásia
+4.Homi J. Bhabha;30/10/1909;1948;Cientistas e Inventores;Ásia
+5.Vikram Sarabhai;12/08/1919;1962;Cientistas e Inventores;Ásia
+6.A. P. J. Abdul Kalam;15/10/1931;1980;Cientistas e Inventores;Ásia
+7.Jagadish Chandra Bose;30/11/1858;1895;Cientistas e Inventores;Ásia
+8.Meghnad Saha;06/10/1893;1920;Cientistas e Inventores;Ásia
+9.Subrahmanyan Chandrasekhar;19/10/1910;1930;Cientistas e Inventores;Ásia
+10.Har Gobind Khorana;09/01/1922;1968;Cientistas e Inventores;Ásia
+11.Venkatraman Ramakrishnan;01/04/1952;2009;Cientistas e Inventores;Ásia
+12.Tu Youyou;30/12/1930;1972;Cientistas e Inventores;Ásia
+13.Qian Xuesen;11/12/1911;1955;Cientistas e Inventores;Ásia
+14.Yuan Longping;07/09/1930;1973;Cientistas e Inventores;Ásia
+15.Chen-Ning Yang;01/10/1922;1956;Cientistas e Inventores;Ásia
+16.Tsung-Dao Lee;24/11/1926;1956;Cientistas e Inventores;Ásia
+17.Chien-Shiung Wu;31/05/1912;1956;Cientistas e Inventores;Ásia
+18.Charles K. Kao;04/11/1933;1966;Cientistas e Inventores;Ásia
+19.Hideki Yukawa;23/01/1907;1935;Cientistas e Inventores;Ásia
+20.Sin-Itiro Tomonaga;31/03/1906;1943;Cientistas e Inventores;Ásia
+21.Leo Esaki;12/03/1925;1957;Cientistas e Inventores;Ásia
+22.Susumu Tonegawa;05/09/1939;1976;Cientistas e Inventores;Ásia
+23.Shinya Yamanaka;04/09/1962;2006;Cientistas e Inventores;Ásia
+24.Yoshinori Ohsumi;09/02/1945;1992;Cientistas e Inventores;Ásia
+25.Tasuku Honjo;27/01/1942;1992;Cientistas e Inventores;Ásia
+26.Akira Yoshino;30/01/1948;1985;Cientistas e Inventores;Ásia
+27.Shuji Nakamura;22/05/1954;1993;Cientistas e Inventores;Ásia
+28.Isamu Akasaki;30/01/1929;1989;Cientistas e Inventores;Ásia
+29.Hiroshi Amano;11/09/1960;1989;Cientistas e Inventores;Ásia
+
+
+
+
+1.Ahmed Zewail;26/02/1946;1999;Cientistas e Inventores;África
+2.Mostafa El-Sayed;08/05/1933;1960;Cientistas e Inventores;África
+3.Farouk El-Baz;02/01/1938;1969;Cientistas e Inventores;África
+4.Magdi Yacoub;16/11/1935;1980;Cientistas e Inventores;África
+5.Ali Moustafa Mosharafa;11/07/1898;1923;Cientistas e Inventores;África
+6.Sameera Moussa;03/03/1917;1948;Cientistas e Inventores;África
+7.Christiaan Barnard;08/11/1922;1967;Cientistas e Inventores;África
+8.Max Theiler;30/01/1899;1937;Cientistas e Inventores;África
+9.Allan Cormack;23/02/1924;1963;Cientistas e Inventores;África
+10.Aaron Klug;11/08/1926;1982;Cientistas e Inventores;África
+11.Sydney Brenner;13/01/1927;1961;Cientistas e Inventores;África
+12.Michael Levitt;09/05/1947;1976;Cientistas e Inventores;África
+13.Mark Shuttleworth;18/09/1973;1999;Cientistas e Inventores;África
+14.Elon Musk;28/06/1971;1999;Cientistas e Inventores;África
+15.Philip Emeagwali;23/08/1954;1989;Cientistas e Inventores;África
+16.Bartholomew Nnaji;13/07/1956;1991;Cientistas e Inventores;África
+17.Cheikh Anta Diop;29/12/1923;1954;Cientistas e Inventores;África
+18.Wangari Maathai;01/04/1940;1977;Cientistas e Inventores;África
+19.Thomas Odhiambo;04/02/1931;1970;Cientistas e Inventores;África
+20.Calestous Juma;09/06/1953;1988;Cientistas e Inventores;África
+21.Tebello Nyokong;20/10/1951;1992;Cientistas e Inventores;África
+22.Quarraisha Abdool Karim;20/03/1960;1990;Cientistas e Inventores;África
+23.Salim Abdool Karim;29/07/1960;1990;Cientistas e Inventores;África
+24.Glenda Gray;14/12/1962;1996;Cientistas e Inventores;África
+25.Himla Soodyall;15/06/1963;1992;Cientistas e Inventores;África
+26.Rachid Yazami;16/04/1953;1980;Cientistas e Inventores;África
+27.Moncef Slaoui;22/07/1959;1998;Cientistas e Inventores;África
+28.Claude Cohen-Tannoudji;01/04/1933;1973;Cientistas e Inventores;África
+29.Serge Haroche;11/09/1944;1996;Cientistas e Inventores;África
+
+
+
+
+1.Howard Florey;24/09/1898;1940;Cientistas e Inventores;Oceania
+2.Ernest Rutherford;30/08/1871;1898;Cientistas e Inventores;Oceania
+3.William Lawrence Bragg;31/03/1890;1913;Cientistas e Inventores;Oceania
+4.William Henry Bragg;02/07/1862;1913;Cientistas e Inventores;Oceania
+5.Macfarlane Burnet;03/09/1899;1949;Cientistas e Inventores;Oceania
+6.John Eccles;27/01/1903;1951;Cientistas e Inventores;Oceania
+7.Alexander Prokhorov;11/07/1916;1955;Cientistas e Inventores;Oceania
+8.John Cornforth;07/09/1917;1965;Cientistas e Inventores;Oceania
+9.Peter Doherty;15/10/1940;1974;Cientistas e Inventores;Oceania
+10.Barry Marshall;30/09/1951;1982;Cientistas e Inventores;Oceania
+11.Robin Warren;11/06/1937;1982;Cientistas e Inventores;Oceania
+12.Elizabeth Blackburn;26/11/1948;1985;Cientistas e Inventores;Oceania
+13.Brian Schmidt;24/02/1967;1998;Cientistas e Inventores;Oceania
+14.Maurice Wilkins;15/12/1916;1953;Cientistas e Inventores;Oceania
+15.Alan MacDiarmid;14/04/1927;1977;Cientistas e Inventores;Oceania
+16.Mark Oliphant;08/10/1901;1934;Cientistas e Inventores;Oceania
+17.Douglas Mawson;05/05/1882;1911;Cientistas e Inventores;Oceania
+18.Lawrence Hargrave;29/01/1850;1894;Cientistas e Inventores;Oceania
+19.John O'Sullivan;13/08/1947;1992;Cientistas e Inventores;Oceania
+20.Graeme Clark;16/08/1935;1978;Cientistas e Inventores;Oceania
+21.Fiona Wood;02/02/1958;1992;Cientistas e Inventores;Oceania
+22.Ian Frazer;06/01/1953;1991;Cientistas e Inventores;Oceania
+23.Gustav Nossal;04/06/1931;1957;Cientistas e Inventores;Oceania
+24.Terence Tao;17/07/1975;2000;Cientistas e Inventores;Oceania
+25.Roy Kerr;16/05/1934;1963;Cientistas e Inventores;Oceania
+26.William Pickering;24/12/1910;1958;Cientistas e Inventores;Oceania
+27.Beatrice Tinsley;27/01/1941;1967;Cientistas e Inventores;Oceania
+28.Ruby Payne-Scott;28/05/1912;1944;Cientistas e Inventores;Oceania
+29.Helen Quinn;19/05/1943;1977;Cientistas e Inventores;Oceania
+
+
+
+
+1.Martin Luther King Jr.;15/01/1929;1955;Líderes e Pensadores Sociais;América
+2.Paulo Freire;19/09/1921;1968;Líderes e Pensadores Sociais;América
+3.Abraham Lincoln;12/02/1809;1860;Líderes e Pensadores Sociais;América
+4.George Washington;22/02/1732;1775;Líderes e Pensadores Sociais;América
+5.Thomas Jefferson;13/04/1743;1776;Líderes e Pensadores Sociais;América
+6.Franklin D. Roosevelt;30/01/1882;1932;Líderes e Pensadores Sociais;América
+7.Eleanor Roosevelt;11/10/1884;1933;Líderes e Pensadores Sociais;América
+8.Rosa Parks;04/02/1913;1955;Líderes e Pensadores Sociais;América
+9.Malcolm X;19/05/1925;1952;Líderes e Pensadores Sociais;América
+10.Harriet Tubman;15/03/1822;1849;Líderes e Pensadores Sociais;América
+11.Frederick Douglass;14/02/1818;1845;Líderes e Pensadores Sociais;América
+12.Susan B. Anthony;15/02/1820;1851;Líderes e Pensadores Sociais;América
+13.Cesar Chavez;31/03/1927;1962;Líderes e Pensadores Sociais;América
+14.Noam Chomsky;07/12/1928;1957;Líderes e Pensadores Sociais;América
+15.Angela Davis;26/01/1944;1969;Líderes e Pensadores Sociais;América
+16.Simón Bolívar;24/07/1783;1813;Líderes e Pensadores Sociais;América
+17.José de San Martín;25/02/1778;1812;Líderes e Pensadores Sociais;América
+18.Che Guevara;14/06/1928;1959;Líderes e Pensadores Sociais;América
+19.Fidel Castro;13/08/1926;1959;Líderes e Pensadores Sociais;América
+20.Eva Perón;07/05/1919;1945;Líderes e Pensadores Sociais;América
+21.Salvador Allende;26/06/1908;1970;Líderes e Pensadores Sociais;América
+22.Rigoberta Menchú;09/01/1959;1983;Líderes e Pensadores Sociais;América
+23.Oscar Romero;15/08/1917;1977;Líderes e Pensadores Sociais;América
+24.Zumbi dos Palmares;20/11/1655;1678;Líderes e Pensadores Sociais;América
+25.Tiradentes;12/11/1746;1789;Líderes e Pensadores Sociais;América
+26.Milton Santos;03/05/1926;1978;Líderes e Pensadores Sociais;América
+27.Marielle Franco;27/07/1979;2016;Líderes e Pensadores Sociais;América
+28.Juscelino Kubitschek;12/09/1902;1956;Líderes e Pensadores Sociais;América
+29.Darcy Ribeiro;26/10/1922;1960;Líderes e Pensadores Sociais;América
+
+
+
+
+1.Simone de Beauvoir;09/01/1908;1949;Líderes e Pensadores Sociais;Europa
+2.Karl Marx;05/05/1818;1848;Líderes e Pensadores Sociais;Europa
+3.Friedrich Engels;28/11/1820;1845;Líderes e Pensadores Sociais;Europa
+4.Jean-Jacques Rousseau;28/06/1712;1750;Líderes e Pensadores Sociais;Europa
+5.Voltaire;21/11/1694;1718;Líderes e Pensadores Sociais;Europa
+6.Montesquieu;18/01/1689;1748;Líderes e Pensadores Sociais;Europa
+7.John Locke;29/08/1632;1689;Líderes e Pensadores Sociais;Europa
+8.Adam Smith;16/06/1723;1776;Líderes e Pensadores Sociais;Europa
+9.Immanuel Kant;22/04/1724;1781;Líderes e Pensadores Sociais;Europa
+10.Jean-Paul Sartre;21/06/1905;1938;Líderes e Pensadores Sociais;Europa
+11.Albert Camus;07/11/1913;1942;Líderes e Pensadores Sociais;Europa
+12.Michel Foucault;15/10/1926;1961;Líderes e Pensadores Sociais;Europa
+13.Hannah Arendt;14/10/1906;1951;Líderes e Pensadores Sociais;Europa
+14.Max Weber;21/04/1864;1905;Líderes e Pensadores Sociais;Europa
+15.Émile Durkheim;15/04/1858;1893;Líderes e Pensadores Sociais;Europa
+16.Winston Churchill;30/11/1874;1940;Líderes e Pensadores Sociais;Europa
+17.Charles de Gaulle;22/11/1890;1940;Líderes e Pensadores Sociais;Europa
+18.Emmeline Pankhurst;15/07/1858;1903;Líderes e Pensadores Sociais;Europa
+19.Mary Wollstonecraft;27/04/1759;1792;Líderes e Pensadores Sociais;Europa
+20.Florence Nightingale;12/05/1820;1854;Líderes e Pensadores Sociais;Europa
+21.Maria Montessori;31/08/1870;1907;Líderes e Pensadores Sociais;Europa
+22.Jean Piaget;09/08/1896;1923;Líderes e Pensadores Sociais;Europa
+23.Sigmund Freud;06/05/1856;1899;Líderes e Pensadores Sociais;Europa
+24.Carl Jung;26/07/1875;1912;Líderes e Pensadores Sociais;Europa
+25.Bertrand Russell;18/05/1872;1903;Líderes e Pensadores Sociais;Europa
+26.George Orwell;25/06/1903;1945;Líderes e Pensadores Sociais;Europa
+27.Václav Havel;05/10/1936;1977;Líderes e Pensadores Sociais;Europa
+28.Lech Wałęsa;29/09/1943;1980;Líderes e Pensadores Sociais;Europa
+29.Mikhail Gorbachev;02/03/1931;1985;Líderes e Pensadores Sociais;Europa
+
+
+
+
+1.Mahatma Gandhi;02/10/1869;1915;Líderes e Pensadores Sociais;Ásia
+2.Jawaharlal Nehru;14/11/1889;1929;Líderes e Pensadores Sociais;Ásia
+3.B. R. Ambedkar;14/04/1891;1927;Líderes e Pensadores Sociais;Ásia
+4.Rabindranath Tagore;07/05/1861;1913;Líderes e Pensadores Sociais;Ásia
+5.Madre Teresa de Calcutá;26/08/1910;1950;Líderes e Pensadores Sociais;Ásia
+6.Dalai Lama;06/07/1935;1950;Líderes e Pensadores Sociais;Ásia
+7.Sun Yat-sen;12/11/1866;1911;Líderes e Pensadores Sociais;Ásia
+8.Mao Tsé-Tung;26/12/1893;1935;Líderes e Pensadores Sociais;Ásia
+9.Deng Xiaoping;22/08/1904;1978;Líderes e Pensadores Sociais;Ásia
+10.Confúcio;28/09/0551;0500;Líderes e Pensadores Sociais;Ásia
+11.Ho Chi Minh;19/05/1890;1945;Líderes e Pensadores Sociais;Ásia
+12.Võ Nguyên Giáp;25/08/1911;1954;Líderes e Pensadores Sociais;Ásia
+13.Aung San Suu Kyi;19/06/1945;1988;Líderes e Pensadores Sociais;Ásia
+14.Lee Kuan Yew;16/09/1923;1959;Líderes e Pensadores Sociais;Ásia
+15.Sukarno;06/06/1901;1945;Líderes e Pensadores Sociais;Ásia
+16.Corazon Aquino;25/01/1933;1986;Líderes e Pensadores Sociais;Ásia
+17.José Rizal;19/06/1861;1887;Líderes e Pensadores Sociais;Ásia
+18.Malala Yousafzai;12/07/1997;2012;Líderes e Pensadores Sociais;Ásia
+19.Muhammad Yunus;28/06/1940;1976;Líderes e Pensadores Sociais;Ásia
+20.Sheikh Mujibur Rahman;17/03/1920;1971;Líderes e Pensadores Sociais;Ásia
+21.Mustafa Kemal Atatürk;19/05/1881;1919;Líderes e Pensadores Sociais;Ásia
+22.David Ben-Gurion;16/10/1886;1948;Líderes e Pensadores Sociais;Ásia
+23.Golda Meir;03/05/1898;1969;Líderes e Pensadores Sociais;Ásia
+24.Yitzhak Rabin;01/03/1922;1974;Líderes e Pensadores Sociais;Ásia
+25.Yasser Arafat;24/08/1929;1969;Líderes e Pensadores Sociais;Ásia
+26.Edward Said;01/11/1935;1978;Líderes e Pensadores Sociais;Ásia
+27.Shirin Ebadi;21/06/1947;2003;Líderes e Pensadores Sociais;Ásia
+28.Narges Mohammadi;21/04/1972;2011;Líderes e Pensadores Sociais;Ásia
+29.Liu Xiaobo;28/12/1955;1989;Líderes e Pensadores Sociais;Ásia
+
+
+
+
+1.Nelson Mandela;18/07/1918;1964;Líderes e Pensadores Sociais;África
+2.Desmond Tutu;07/10/1931;1984;Líderes e Pensadores Sociais;África
+3.Steve Biko;18/12/1946;1969;Líderes e Pensadores Sociais;África
+4.Winnie Madikizela-Mandela;26/09/1936;1962;Líderes e Pensadores Sociais;África
+5.Oliver Tambo;27/10/1917;1960;Líderes e Pensadores Sociais;África
+6.Albert Luthuli;23/10/1898;1952;Líderes e Pensadores Sociais;África
+7.Miriam Tlali;11/11/1933;1975;Líderes e Pensadores Sociais;África
+8.Kwame Nkrumah;21/09/1909;1957;Líderes e Pensadores Sociais;África
+9.Kofi Annan;08/04/1938;1997;Líderes e Pensadores Sociais;África
+10.Patrice Lumumba;02/07/1925;1960;Líderes e Pensadores Sociais;África
+11.Thomas Sankara;21/12/1949;1983;Líderes e Pensadores Sociais;África
+12.Julius Nyerere;13/04/1922;1961;Líderes e Pensadores Sociais;África
+13.Jomo Kenyatta;20/10/1897;1963;Líderes e Pensadores Sociais;África
+14.Haile Selassie;23/07/1892;1930;Líderes e Pensadores Sociais;África
+15.Kenneth Kaunda;28/04/1924;1964;Líderes e Pensadores Sociais;África
+16.Samora Machel;29/09/1933;1975;Líderes e Pensadores Sociais;África
+17.Amílcar Cabral;12/09/1924;1956;Líderes e Pensadores Sociais;África
+18.Agostinho Neto;17/09/1922;1975;Líderes e Pensadores Sociais;África
+19.Léopold Sédar Senghor;09/10/1906;1960;Líderes e Pensadores Sociais;África
+20.Frantz Fanon;20/07/1925;1952;Líderes e Pensadores Sociais;África
+21.Chinua Achebe;16/11/1930;1958;Líderes e Pensadores Sociais;África
+22.Wole Soyinka;13/07/1934;1960;Líderes e Pensadores Sociais;África
+23.Ngũgĩ wa Thiong'o;05/01/1938;1964;Líderes e Pensadores Sociais;África
+24.Nawal El Saadawi;27/10/1931;1972;Líderes e Pensadores Sociais;África
+25.Gamal Abdel Nasser;15/01/1918;1952;Líderes e Pensadores Sociais;África
+26.Anwar Sadat;25/12/1918;1970;Líderes e Pensadores Sociais;África
+27.Boutros Boutros-Ghali;14/11/1922;1992;Líderes e Pensadores Sociais;África
+28.Ellen Johnson Sirleaf;29/10/1938;2006;Líderes e Pensadores Sociais;África
+29.Leymah Gbowee;01/02/1972;2003;Líderes e Pensadores Sociais;África
+
+
+1.Kate Sheppard;10/03/1847;1893;Líderes e Pensadores Sociais;Oceania
+2.Jacinda Ardern;26/07/1980;2017;Líderes e Pensadores Sociais;Oceania
+3.Gough Whitlam;11/07/1916;1972;Líderes e Pensadores Sociais;Oceania
+4.Bob Hawke;09/12/1929;1983;Líderes e Pensadores Sociais;Oceania
+5.Paul Keating;18/01/1944;1991;Líderes e Pensadores Sociais;Oceania
+6.John Curtin;08/01/1885;1941;Líderes e Pensadores Sociais;Oceania
+7.Robert Menzies;20/12/1894;1939;Líderes e Pensadores Sociais;Oceania
+8.Julia Gillard;29/09/1961;2010;Líderes e Pensadores Sociais;Oceania
+9.Kevin Rudd;21/09/1957;2007;Líderes e Pensadores Sociais;Oceania
+10.Eddie Mabo;29/06/1936;1992;Líderes e Pensadores Sociais;Oceania
+11.Vincent Lingiari;15/06/1908;1966;Líderes e Pensadores Sociais;Oceania
+12.Charles Perkins;16/06/1936;1965;Líderes e Pensadores Sociais;Oceania
+13.Lowitja O'Donoghue;01/08/1932;1976;Líderes e Pensadores Sociais;Oceania
+14.Noel Pearson;25/06/1965;1993;Líderes e Pensadores Sociais;Oceania
+15.Pat Dodson;29/01/1948;1991;Líderes e Pensadores Sociais;Oceania
+16.Germaine Greer;29/01/1939;1970;Líderes e Pensadores Sociais;Oceania
+17.Vida Goldstein;13/04/1869;1903;Líderes e Pensadores Sociais;Oceania
+18.Edith Cowan;02/08/1861;1921;Líderes e Pensadores Sociais;Oceania
+19.H. V. Evatt;30/04/1894;1948;Líderes e Pensadores Sociais;Oceania
+20.Michael Joseph Savage;23/03/1872;1935;Líderes e Pensadores Sociais;Oceania
+21.Peter Fraser;28/08/1884;1940;Líderes e Pensadores Sociais;Oceania
+22.Norman Kirk;06/01/1923;1972;Líderes e Pensadores Sociais;Oceania
+23.David Lange;04/08/1942;1984;Líderes e Pensadores Sociais;Oceania
+24.Helen Clark;26/02/1950;1999;Líderes e Pensadores Sociais;Oceania
+25.Apirana Ngata;03/07/1874;1905;Líderes e Pensadores Sociais;Oceania
+26.Whina Cooper;09/12/1895;1975;Líderes e Pensadores Sociais;Oceania
+27.Te Puea Hērangi;09/11/1883;1921;Líderes e Pensadores Sociais;Oceania
+28.Tāme Iti;19/06/1952;1972;Líderes e Pensadores Sociais;Oceania
+29.Julian Assange;03/07/1971;2010;Líderes e Pensadores Sociais;Oceania

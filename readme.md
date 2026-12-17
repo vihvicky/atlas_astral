@@ -75,3 +75,7 @@ O projeto está estruturado para publicação direta no **Streamlit Community Cl
 
 - Separar a aplicação em módulos (`app.py`, `capa.py`, `estilo.py`, `leitor_html.py` e `modelos.py`) facilitou a organização do código em POO e permitiu integrar as análises interativas e o CRUD completo sem sobrecarregar o arquivo principal.
 - Durante o desenvolvimento, ajustamos a codificação em Base64 da ilustração do Sol na capa para evitar falhas de carregamento, a sincronização das edições feitas pela interface diretamente no `continentes.html` e a organização limpa do repositório para o deploy online.
+
+## Diagrama de Classes
+
+![Diagrama de Classes](<diagrama de classes.png>)
